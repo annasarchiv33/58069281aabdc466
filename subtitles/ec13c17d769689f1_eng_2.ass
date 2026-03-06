@@ -1,0 +1,320 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:31.73,0:01:33.33,Main,Vortex,0,0,0,,It's time to end this. {1.34}
+Dialogue: 0,0:01:45.34,0:01:46.55,Main,Little Johnny,0,0,0,,Big Johnny! {1.46}
+Dialogue: 0,0:01:54.24,0:01:57.35,Main,Vortex,0,0,0,,Damn you, you ungrateful little animal! {1.55}
+Dialogue: 0,0:02:01.22,0:02:04.11,Main,Vortex,0,0,0,,You're asking for it, then!
+Dialogue: 0,0:02:05.49,0:02:07.05,Main,Little Johnny,0,0,0,,Big Johnny!
+Dialogue: 0,0:02:07.05,0:02:08.74,Main,Vortex,0,0,0,,Disappear!
+Dialogue: 0,0:02:12.91,0:02:14.11,Main,Vortex,0,0,0,,Disappear!
+Dialogue: 0,0:02:14.11,0:02:16.10,Main,Vortex,0,0,0,,Huh? What's happening?
+Dialogue: 0,0:02:17.07,0:02:18.03,Main,Vortex,0,0,0,,Disappear!
+Dialogue: 0,0:02:18.03,0:02:19.29,Main,Vortex,0,0,0,,Disappear! Di—
+Dialogue: 0,0:02:30.84,0:02:33.14,Main,Vortex,0,0,0,,Why is this happen— {2.31}
+Dialogue: 0,0:02:41.00,0:02:42.65,Main,Villagers,0,0,0,,Hero Vortex just lost?
+Dialogue: 0,0:02:42.65,0:02:44.77,Main,Villagers,0,0,0,,But isn't he X? Isn't he Rank 1?
+Dialogue: 0,0:02:44.77,0:02:47.61,Main,Villager kid,0,0,0,,Rank 1 hero Vortex lost just like that?
+Dialogue: 0,0:02:54.45,0:02:56.66,Main,Villagers,0,0,0,,The monster is coming! Run!
+Dialogue: 0,0:02:57.04,0:02:58.83,Main,Villager A,0,0,0,,D-Don't come any closer!
+Dialogue: 0,0:03:02.24,0:03:03.48,Main,Little Johnny,0,0,0,,That's enough!
+Dialogue: 0,0:03:08.91,0:03:12.00,Main,Little Johnny,0,0,0,,Big Johnny, no one is going to hurt us now!
+Dialogue: 0,0:03:13.10,0:03:15.59,Main,Little Johnny,0,0,0,,Good job! You've done great!
+Dialogue: 0,0:03:15.59,0:03:19.04,Main,Little Johnny,0,0,0,,But you can't keep causing destruction \Nlike this anymore!
+Dialogue: 0,0:03:21.04,0:03:22.75,Main,Little Johnny,0,0,0,,I don't want to lose you!
+Dialogue: 0,0:03:23.60,0:03:26.99,Main,Little Johnny,0,0,0,,I don't want to lose family anymore!
+Dialogue: 0,0:03:30.73,0:03:35.71,Main,Little Johnny,0,0,0,,Sorrow can't heal wounds, \Nnor miraculously bring back the dead.
+Dialogue: 0,0:03:36.38,0:03:42.29,Flashback,Sheng,0,0,0,,But it allows us to remember what our \Nhearts truly valued, truly needed. {from ep 17}
+Dialogue: 0,0:03:42.64,0:03:45.92,Main,Sheng&Little Johnny,0,0,0,,So when it's time to cry, we must cry loudly.
+Dialogue: 0,0:03:46.61,0:03:51.88,Main,Sheng&LIttle Johnny,0,0,0,,But after crying, we mustn't forget that \Nwhat makes hope go on is the power of a smile.
+Dialogue: 0,0:04:08.07,0:04:10.45,Sign_Basic,Text,0,0,0,,{\fad(200,250)\pos(250,78)\an7\fs10\b1\3c&HAE9771&\shad0}Unknown Caller\N{\c&HD2BF9F&\fs8}Don't do anything unnecessary
+Dialogue: 0,0:04:18.59,0:04:20.95,Italics - Top,News,0,0,0,,A village was attacked \Nby an unidentified creature.
+Dialogue: 0,0:04:20.95,0:04:23.57,Italics - Top,News,0,0,0,,Hero Vortex made it on scene \Nin time to assist with the rescue.
+Dialogue: 0,0:04:23.57,0:04:25.88,Italics - Top,News,0,0,0,,However, according to \Nlocal eyewitness reports,
+Dialogue: 0,0:04:25.88,0:04:28.15,Italics - Top,News,0,0,0,,Vortex was badly beaten and gravely wounded.
+Dialogue: 0,0:04:28.15,0:04:31.26,Italics - Top,News,0,0,0,,The monster was subdued by a 9-year-old boy.
+Dialogue: 0,0:04:31.26,0:04:33.69,Italics - Top,News,0,0,0,,We will follow this story closely.
+Dialogue: 0,0:04:33.69,0:04:36.66,Italics - Top,News,0,0,0,,Presently, Hero Vortex is \Nrecuperating at a hospital,
+Dialogue: 0,0:04:36.66,0:04:38.57,Italics - Top,News,0,0,0,,though the extent of his \Ninjuries are unknown.
+Dialogue: 0,0:04:25.17,0:04:31.96,Sign_Basic,Text,0,0,0,,{\pos(60,256)\an1\fs12\b1\shad0\3c&H2F2FA2&}Monster appears in suburbs, Hero Vortex reaches the scene
+Dialogue: 0,0:04:25.17,0:04:31.96,Sign_Basic,Text,0,0,0,,{\an1\fs12\b1\shad0\3c&H2F2FA2&\pos(345.333,240.667)}Monster subdued by child
+Dialogue: 0,0:04:31.96,0:04:36.97,Sign_Basic,Text,0,0,0,,{\pos(188.667,204)\fs10\an7\c&HAEABA2&\3c&HEAEAE4&\shad0\frz355.2}Latest updates state, Hero Vortex is being treated at a hospital.\NThe identity of the child who subdued the monster is garnering public attention.
+Dialogue: 0,0:04:38.57,0:04:43.29,Main,Passerby A,0,0,0,,Did you hear? The Rank 1 hero lost to a \Nmonster that a 9-year-old could handle!
+Dialogue: 0,0:04:43.29,0:04:45.41,Main,Passerby B,0,0,0,,What? That's ridiculous!
+Dialogue: 0,0:04:45.41,0:04:47.73,Main,Passerby C,0,0,0,,What's that kid's deal? He's amazing!
+Dialogue: 0,0:04:47.73,0:04:50.44,Main,Passerby D,0,0,0,,Maybe he can be nurtured into a hero \Nwith summoning abilities!
+Dialogue: 0,0:04:55.00,0:04:58.05,Main,Reporters,0,0,0,,Please tell us! Is Hero Sheng your father?
+Dialogue: 0,0:04:58.05,0:05:00.31,Main,Reporters,0,0,0,,What is your relationship \Nwith the unidentified creature?
+Dialogue: 0,0:05:00.31,0:05:02.41,Main,Reporters,0,0,0,,Were you born with the ability \Nto communicate with creatures?
+Dialogue: 0,0:05:02.41,0:05:04.16,Main,Reporters,0,0,0,,Or was it a skill your father taught you?
+Dialogue: 0,0:05:08.51,0:05:12.27,Italics,Little Johnny,0,0,0,,I have a lot of questions \NI want answered, too.
+Dialogue: 0,0:05:13.67,0:05:17.09,Italics,Little Johnny,0,0,0,,So I must go and see him.
+Dialogue: 0,0:05:13.67,0:05:15.05,Main - Top,Reporters,0,0,0,,He's here! He's here!
+Dialogue: 0,0:05:17.09,0:05:19.52,Italics - Top,News,0,0,0,,Following the exposure of the \Nmysterious boy's identity,
+Dialogue: 0,0:05:19.52,0:05:23.00,Italics - Top,News,0,0,0,,Hero Sheng, who's been secluded for many years,\Nhas once again entered the public eye.
+Dialogue: 0,0:05:23.72,0:05:25.31,Main,Vortex,0,0,0,,Damn him!
+Dialogue: 0,0:05:25.85,0:05:29.69,Main,Vortex,0,0,0,,Not only did he refuse to aid me, \Nhe even left behind a pesky problem!
+Dialogue: 0,0:05:29.69,0:05:33.57,Main,Vortex,0,0,0,,What the hell is that beast by \Nthat little bastard's side?!
+Dialogue: 0,0:05:36.07,0:05:38.57,Main,Vortex,0,0,0,,Get the hell out! \NI don't want to see anyone right now!
+Dialogue: 0,0:05:38.57,0:05:39.61,Main,Little Johnny,0,0,0,,It's me.
+Dialogue: 0,0:05:40.79,0:05:43.04,Main,Vortex,0,0,0,,You little punk! What are doing here?!
+Dialogue: 0,0:05:43.59,0:05:45.69,Main,Little Johnny,0,0,0,,I heard your conversation.
+Dialogue: 0,0:05:45.69,0:05:48.60,Main,Little Johnny,0,0,0,,Did you have something \Nto do with Dad's deatH?
+Dialogue: 0,0:05:50.13,0:05:52.55,Main,Vortex,0,0,0,,I'm the rank 1 hero.
+Dialogue: 0,0:05:53.13,0:05:57.25,Main,Vortex,0,0,0,,You think I need to dirty my hands for \Nsome washed up, second-rate loser?
+Dialogue: 0,0:05:59.13,0:06:01.01,Main,Little Johnny,0,0,0,,Because you needed him.
+Dialogue: 0,0:06:01.01,0:06:05.05,Main,Little Johnny,0,0,0,,Without him, you couldn't defeat \Nthe rank 2 hero, Phobiaclone.
+Dialogue: 0,0:06:06.64,0:06:10.56,Main,Vortex,0,0,0,,Piss off! What do you know, punk?!
+Dialogue: 0,0:06:10.56,0:06:13.49,Main,Vortex,0,0,0,,Disappear from my sight—
+Dialogue: 0,0:06:23.13,0:06:24.62,Main,Vortex,0,0,0,,Leave!
+Dialogue: 0,0:06:25.12,0:06:26.66,Main,Vortex,0,0,0,,Get out!
+Dialogue: 0,0:06:29.04,0:06:30.18,Main,Little Johnny,0,0,0,,Thank you.
+Dialogue: 0,0:06:30.18,0:06:33.24,Main,Little Johnny,0,0,0,,Because of you, I've received an invite from FOMO.
+Dialogue: 0,0:06:35.08,0:06:36.38,Main,Vortex,0,0,0,,What did you say?
+Dialogue: 0,0:06:36.38,0:06:42.15,Main,Little Johnny,0,0,0,,Next time, I'll be asking for your answer \Non the ranking tournament stage.
+Dialogue: 0,0:07:11.21,0:07:15.27,Main,Little Johnny,0,0,0,,Yeah! I made it to the top \Nand defended my title again!
+Dialogue: 0,0:07:15.27,0:07:16.25,Main,Little Johnny,0,0,0,,Here!
+Dialogue: 0,0:07:16.25,0:07:17.36,Main,Liu,0,0,0,,That's enough. {I couldn't find this guy's name anywhere. 六哥}
+Dialogue: 0,0:07:18.48,0:07:21.20,Main,Liu,0,0,0,,Video games aren't going to take \Nyou to the top of the ranking tournament.
+Dialogue: 0,0:07:24.40,0:07:25.44,Main,Liu,0,0,0,,Look at you.
+Dialogue: 0,0:07:25.72,0:07:28.93,Main,Liu,0,0,0,,With this slump you're in, you might not\Neven hold onto your Commission ranking.
+Dialogue: 0,0:07:31.25,0:07:34.79,Main,Little Johnny,0,0,0,,Ranking? I actually still have a ranking?
+Dialogue: 0,0:07:34.79,0:07:36.18,Main,Liu,0,0,0,,What nonsense are you spouting?
+Dialogue: 0,0:07:36.73,0:07:39.74,Main,Liu,0,0,0,,Mr. Zac spent a lot of energy \Nand resources on you.
+Dialogue: 0,0:07:40.32,0:07:42.13,Main,Little Johnny,0,0,0,,Yes, yes, I know.
+Dialogue: 0,0:07:44.17,0:07:48.33,Main,Little Johnny,0,0,0,,So I've already done my best to fulfill \Nthe platform's demands, haven't I?
+Dialogue: 0,0:07:48.33,0:07:50.20,Main,Liu,0,0,0,,Who's fulfilling whose demands?
+Dialogue: 0,0:07:50.20,0:07:53.61,Main,Liu,0,0,0,,The team was designed around the\Ncharacteristics and strengths of you two!
+Dialogue: 0,0:07:53.61,0:07:55.14,Main,Little Johnny,0,0,0,,Yeah, yeah.
+Dialogue: 0,0:07:55.97,0:07:58.88,Main,Little Johnny,0,0,0,,All we're suited for is being \Ncute, little, lucky mascots.
+Dialogue: 0,0:07:59.57,0:08:02.49,Main,Little Johnny,0,0,0,,So many years, and we haven't \Nbeen in a single proper fight.
+Dialogue: 0,0:08:02.49,0:08:05.18,Main,Little Johnny,0,0,0,,The highest we've reached was \Ncircling around rank 15.
+Dialogue: 0,0:08:05.18,0:08:08.93,Main,Little Johnny,0,0,0,,The majority of our time is spent doing \Nthings like appearing for the camera, smile.
+Dialogue: 0,0:08:08.93,0:08:11.19,Main,Little Johnny,0,0,0,,Filming an advertisement, smile.
+Dialogue: 0,0:08:12.05,0:08:14.65,Main,Little Johnny,0,0,0,,Meet-and-greet, smile.
+Dialogue: 0,0:08:14.65,0:08:17.11,Flashback,Girl,0,0,0,,Oh! This new design is so cute!
+Dialogue: 0,0:08:17.65,0:08:22.26,Main,Little Johnny,0,0,0,,I never thought it'd be with a smile like \Nthis that I'd be bringing people hope.
+Dialogue: 0,0:08:24.43,0:08:29.24,Main,Liu,0,0,0,,If you hate this job so much, then why\Nwere you so sincere with Mr. Zac back then?
+Dialogue: 0,0:08:30.65,0:08:33.17,Main,Little Johnny,0,0,0,,My original reason for being a hero
+Dialogue: 0,0:08:34.71,0:08:37.61,Main,Little Johnny,0,0,0,,crashed to the earth along with \Nthe roaring plane engine.
+Dialogue: 0,0:08:38.59,0:08:49.85,Sign_Basic,News screen,0,0,0,,{\pos(96,272)\an1\fs12\b1\fnArial\shad0\c&H000000&\3c&HFFFFFF&\fax-.2}This morning at 9:26 AM, a large passenger jet suddenly crashed into a suburban area
+Dialogue: 0,0:08:40.68,0:08:46.06,Flashback_Italics - Top,News,0,0,0,,A large passenger jet crashed into a \Nsuburban area early this morning at 9:26 AM.
+Dialogue: 0,0:08:46.06,0:08:49.27,Flashback_Italics - Top,News,0,0,0,,According to sources, Hero Vortex \Nalso perished in this accident.
+Dialogue: 0,0:08:49.27,0:08:51.63,Flashback_Italics - Top,News,0,0,0,,The cause is still under investigation.
+Dialogue: 0,0:08:58.19,0:09:02.99,Main,Little Johnny,0,0,0,,The answer I wanted was also \Nburied in the wreckage forever.
+Dialogue: 0,0:09:06.01,0:09:07.85,Main,Liu,0,0,0,,I don't know what you're muttering about.
+Dialogue: 0,0:09:07.85,0:09:12.12,Main,Liu,0,0,0,,All right, the big mission you've \Nalways wanted is finally here.
+Dialogue: 0,0:09:17.35,0:09:20.61,Main,Little Johnny,0,0,0,,I'll be joining MG's Ghostblade on...
+Dialogue: 0,0:09:21.19,0:09:23.12,Main,Little Johnny,0,0,0,,a secret escort mission?!
+Dialogue: 0,0:09:23.12,0:09:28.43,Main,Luo Tong,0,0,0,,The attack did cause a portion of Fear to \Nleak out, but it hasn't become widespread.
+Dialogue: 0,0:09:29.12,0:09:32.23,Main,Luo Tong,0,0,0,,We've also made another surprise \Ndiscovery from this incident.
+Dialogue: 0,0:09:32.23,0:09:34.68,Main,Luo Tong,0,0,0,,This is a material that can \Ncompletely suppress Fear.
+Dialogue: 0,0:09:35.17,0:09:39.45,Main,Luo Tong,0,0,0,,I gathered this material from the wreckage of \Nan alien spaceship that crashed many years ago.
+Dialogue: 0,0:09:39.45,0:09:42.81,Main,Luo Tong,0,0,0,,The main focus of the research at \Nthe time was the wreckage itself,
+Dialogue: 0,0:09:42.81,0:09:44.40,Main,Luo Tong,0,0,0,,but we neglected one thing.
+Dialogue: 0,0:09:45.06,0:09:49.20,Main,Luo Tong,0,0,0,,The alien material defies\N all the laws of energy of our world. {changed due to error in previous script}
+Dialogue: 0,0:09:49.20,0:09:51.74,Main,Luo Tong,0,0,0,,That includes Fear and even Trust.
+Dialogue: 0,0:09:52.25,0:09:53.13,Main,Commission female official,0,0,0,,What?
+Dialogue: 0,0:09:53.13,0:09:56.88,Main,Commission female official,0,0,0,,Wouldn't that mean the powers brought \Nabout by Trust would become useless?
+Dialogue: 0,0:09:56.88,0:09:58.17,Main,Commission female official,0,0,0,,That's inconceivable!
+Dialogue: 0,0:09:58.51,0:10:04.34,Main,Luo Tong,0,0,0,,Which is why I hope to conduct a secret survey\Non the spaceship wreckage immediately!
+Dialogue: 0,0:10:09.80,0:10:12.56,Main,Commission female official,0,0,0,,All right. We accept your proposal.
+Dialogue: 0,0:10:12.56,0:10:17.32,Main,Luo Tong,0,0,0,,Excellent! I'll notify my team members \Nand we'll set out right away!
+Dialogue: 0,0:10:22.88,0:10:23.92,Main,Commission female official,0,0,0,,Speak.
+Dialogue: 0,0:10:25.03,0:10:27.03,Main,Commission female official,0,0,0,,Oho, your sense of smell \Nis a little too keen.
+Dialogue: 0,0:10:27.53,0:10:31.88,Main,Micky,0,0,0,,With such obvious movement, \Nit's hard for people not to find out.
+Dialogue: 0,0:10:31.88,0:10:34.87,Main,Micky,0,0,0,,I'm not calling to gather \Ninformation from you.
+Dialogue: 0,0:10:34.87,0:10:38.83,Main,Micky,0,0,0,,On the contrary, I'd like to \Nshare some news with you.
+Dialogue: 0,0:10:46.42,0:10:47.47,Main,Commission female official,0,0,0,,Understood.
+Dialogue: 0,0:10:51.43,0:10:52.47,Main,Little Johnny,0,0,0,,Hi there, Ghostblade.
+Dialogue: 0,0:10:53.51,0:10:56.77,Main,Little Johnny,0,0,0,,I'm Little Johnny of FOMO. \NYour reputation precedes you.
+Dialogue: 0,0:10:57.69,0:10:59.98,Main,Little Johnny,0,0,0,,It'll be a pleasure working with you!
+Dialogue: 0,0:11:03.09,0:11:04.56,Main,Little Johnny,0,0,0,,Hey, Big Johnny!
+Dialogue: 0,0:11:06.57,0:11:09.29,Main,Little Johnny,0,0,0,,Okay, Big Johnny, stop being so nervous.
+Dialogue: 0,0:11:09.29,0:11:10.50,Main,Little Johnny,0,0,0,,Hey, Big Johnny!
+Dialogue: 0,0:11:12.39,0:11:13.80,Main,Little Johnny,0,0,0,,Big Johnny, stop!
+Dialogue: 0,0:11:15.28,0:11:19.61,Main,Rock,0,0,0,,Well this sure fits the spirit with which you've\Nalways handled FOMO—carefree and unrestrained.
+Dialogue: 0,0:11:20.19,0:11:21.54,Main,Zac,0,0,0,,It's a free, open policy.
+Dialogue: 0,0:11:21.54,0:11:25.04,Main,Rock,0,0,0,,Well, pardon me. I must've misremembered.
+Dialogue: 0,0:11:33.29,0:11:36.70,Main,Little Johnny,0,0,0,,Please excuse us, we were \Nrude at our last meeting.
+Dialogue: 0,0:11:36.70,0:11:38.47,Main,Little Johnny,0,0,0,,He's usually not like that.
+Dialogue: 0,0:11:38.93,0:11:42.94,Main,Little Johnny,0,0,0,,Look, Ghostblade. This is my son, Big Johnny!
+Dialogue: 0,0:11:43.91,0:11:47.52,Italics,Little Johnny,0,0,0,,He's ignoring me! It looks like \Nhe doesn't like me, after all.
+Dialogue: 0,0:11:47.52,0:11:50.15,Italics,Little Johnny,0,0,0,,I need to find a topic he's \Ninterested in to break the ice.
+Dialogue: 0,0:11:50.57,0:11:52.88,Main,Little Johnny,0,0,0,,I didn't expect you to like \Nthese whisper flowers, too.
+Dialogue: 0,0:11:52.88,0:11:54.89,Main,Little Johnny,0,0,0,,I grew up with a lot of \Nthese outside my house!
+Dialogue: 0,0:11:55.96,0:11:57.98,Main,Little Johnny,0,0,0,,Big Johnny used to chew \Non them all the time.
+Dialogue: 0,0:11:57.98,0:11:59.44,Main,Little Johnny,0,0,0,,I'd chase him down and smack his bum.
+Dialogue: 0,0:12:01.20,0:12:04.27,Italics,Little Johnny,0,0,0,,Darn it! Looks like that \Nwasn't the right topic!
+Dialogue: 0,0:12:04.27,0:12:06.31,Italics,Little Johnny,0,0,0,,He's not interested in whisper flowers.
+Dialogue: 0,0:12:06.31,0:12:08.18,Italics,Little Johnny,0,0,0,,Looks like we'll just \Nhave to change topics.
+Dialogue: 0,0:12:09.21,0:12:11.72,Main,Little Johnny,0,0,0,,He may be my son, but it's not \Nlike he's my biological son.
+Dialogue: 0,0:12:11.72,0:12:14.76,Main,Little Johnny,0,0,0,,That's why his personality isn't \Nquite like mine. He's so naughty.
+Dialogue: 0,0:12:14.76,0:12:17.98,Main,Little Johnny,0,0,0,,That's right! Ghostblade, do you have any \Nparenting advice you could give me?
+Dialogue: 0,0:12:17.98,0:12:21.56,Main,Little Johnny,0,0,0,,If it's inconvenient for you to talk, \Nwe can add each other on FOMO.
+Dialogue: 0,0:12:22.51,0:12:24.12,Italics,Little Johnny,0,0,0,,Why isn't he responding?!
+Dialogue: 0,0:12:24.47,0:12:27.74,Italics,Little Johnny,0,0,0,,None the chatting tips Liu gave me \Nare working on him!
+Dialogue: 0,0:12:41.85,0:12:45.50,Main,Little Johnny,0,0,0,,I remember sitting in the car \Nwith my dad, just like this.
+Dialogue: 0,0:12:45.50,0:12:47.00,Main,Little Johnny,0,0,0,,We were moving, on our way \Nto build our new home.
+Dialogue: 0,0:12:48.39,0:12:50.30,Main,Little Johnny,0,0,0,,Big Johnny wasn't used to \Nthe new environment yet,
+Dialogue: 0,0:12:50.30,0:12:52.21,Main,Little Johnny,0,0,0,,and kept fighting\Nwith the local kids.
+Dialogue: 0,0:12:52.69,0:12:54.16,Main,Little Johnny,0,0,0,,He almost caused a huge mess.
+Dialogue: 0,0:12:55.59,0:12:58.38,Main,Little Johnny,0,0,0,,I actually haven't reminisced \Non the past in a long time.
+Dialogue: 0,0:12:59.12,0:13:04.34,Main,Little Johnny,0,0,0,,I don't know why, but every time I see you, \NGhostblade, you remind me of the past.
+Dialogue: 0,0:13:12.23,0:13:13.74,Main,Little Johnny,0,0,0,,I get it!
+Dialogue: 0,0:13:14.43,0:13:16.00,Main,Little Johnny,0,0,0,,Thank you, Ghostblade!
+Dialogue: 0,0:13:16.89,0:13:18.38,Main,Little Johnny,0,0,0,,You're opening the window to tell me...
+Dialogue: 0,0:13:18.38,0:13:20.07,Main,Little Johnny,0,0,0,,to let the past be gone with \Nthe wind! Isn't that right?
+Dialogue: 0,0:13:20.96,0:13:24.99,Italics,Little Johnny,0,0,0,,Ever since Hero Vortex died, \NI've lost all direction in my life.
+Dialogue: 0,0:13:26.00,0:13:29.08,Italics,Little Johnny,0,0,0,,Maybe it is time to put down \Neverything from the past...
+Dialogue: 0,0:13:29.08,0:13:30.71,Italics,Little Johnny,0,0,0,,and run towards the future.
+Dialogue: 0,0:13:34.49,0:13:38.07,Italics,Little Johnny,0,0,0,,Dad, if you were still here,
+Dialogue: 0,0:13:38.07,0:13:40.17,Italics,Little Johnny,0,0,0,,how would you wish for me to live?
+Dialogue: 0,0:13:40.68,0:13:42.35,Italics,Little Johnny,0,0,0,,What kind of a person would \Nyou want me to become?
+Dialogue: 0,0:13:51.21,0:13:55.07,Italics,Little Johnny,0,0,0,,Ghostblade... Thank you for your answer...!
+Dialogue: 0,0:13:57.24,0:14:01.08,Main,Little Johnny,0,0,0,,I didn't think someone of your age would \Nalso be interested in Lucky Cyan's music!
+Dialogue: 0,0:14:02.40,0:14:06.51,Main,Little Johnny,0,0,0,,Of those who like this song, nine out of ten \Npeople have some deep, emotional backstory.
+Dialogue: 0,0:14:06.51,0:14:08.50,Main,Little Johnny,0,0,0,,Ghostblade, why don't \Nyou tell me about yours?
+Dialogue: 0,0:14:10.75,0:14:14.46,Flashback,Micky,0,0,0,,I heard that Professor Luo Tong \Nhad a breakthrough discovery.
+Dialogue: 0,0:14:14.46,0:14:16.31,Flashback_Italics,Commission female official,0,0,0,,Oho, your sense of smell \Nis a little too sensitive.
+Dialogue: 0,0:14:17.84,0:14:22.16,Flashback,Micky,0,0,0,,With such obvious movement, \Nit's hard for people not to find out.
+Dialogue: 0,0:14:22.16,0:14:25.29,Flashback,Micky,0,0,0,,I'm not calling to gather \Ninformation from you.
+Dialogue: 0,0:14:25.29,0:14:29.10,Flashback,Micky,0,0,0,,On the contrary, I'd like to \Nshare some news with you.
+Dialogue: 0,0:14:29.10,0:14:31.14,Flashback,Micky,0,0,0,,In Commission Year 18,
+Dialogue: 0,0:14:31.14,0:14:37.48,Flashback,Micky,0,0,0,,MG sent Sheng to investigate\Nthe crash site of the alien spaceship.
+Dialogue: 0,0:14:37.48,0:14:41.41,Flashback,Micky,0,0,0,,After that, I heard that he never \Nreported his findings to the Commission.
+Dialogue: 0,0:14:41.41,0:14:46.50,Flashback,Micky,0,0,0,,So, whatever Sheng discovered there, \Nand potentially whatever he brought back,
+Dialogue: 0,0:14:46.50,0:14:49.79,Flashback,Micky,0,0,0,,there's only one person that \Nwould know anything about it.
+Dialogue: 0,0:14:49.79,0:14:50.83,Flashback_Italics,Commission female official,0,0,0,,Understood.
+Dialogue: 0,0:14:55.77,0:14:58.42,Flashback,Liu Zhen,0,0,0,,To expose this to the \NCommission at this time...
+Dialogue: 0,0:15:00.84,0:15:02.71,Flashback,Liu Zhen,0,0,0,,Aren't you afraid Rock \Nwould become suspicious?
+Dialogue: 0,0:15:03.93,0:15:06.05,Flashback,Liu Zhen,0,0,0,,Little Johnny belongs to FOMO.
+Dialogue: 0,0:15:06.67,0:15:11.23,Flashback,Liu Zhen,0,0,0,,If Rock has a bone to pick, \Nhe can go take it up with Zac.
+Dialogue: 0,0:15:11.94,0:15:15.80,Flashback,Liu Zhen,0,0,0,,So you want to intensify their \Nconflict and reap the benefits.
+Dialogue: 0,0:15:16.70,0:15:19.90,Flashback,Liu Zhen,0,0,0,,No wonder you're here drinking coffee while \Nsuch an important operation is happening.
+Dialogue: 0,0:15:22.10,0:15:27.95,Flashback,Micky,0,0,0,,Don't you forget that we've also invited \Na special guest to make an appearance.
+Dialogue: 0,0:15:44.23,0:15:46.09,Flashback,Micky,0,0,0,,Come to think of it,
+Dialogue: 0,0:15:46.85,0:15:50.96,Flashback,Micky,0,0,0,,all the progress made in the first phase \Nof experiments in amplifying Fear
+Dialogue: 0,0:15:50.96,0:15:53.56,Flashback,Micky,0,0,0,,are thanks to you, Great Journalist Liu.
+Dialogue: 0,0:15:53.56,0:15:55.88,Flashback,Liu Zhen,0,0,0,,It's the work of all the lab employees.
+Dialogue: 0,0:15:55.88,0:15:59.69,Flashback,Liu Zhen,0,0,0,,They've finally proven the necessity \Nof the existence of Fear Value.
+Dialogue: 0,0:15:59.69,0:16:02.28,Flashback,Liu Zhen,0,0,0,,It might even be more stable and \Nmore controllable than Trust Value.
+Dialogue: 0,0:16:02.69,0:16:07.74,Flashback,Micky,0,0,0,,But according to my intelligence, we aren't \Nthe only ones diving into the research.
+Dialogue: 0,0:16:09.67,0:16:11.08,Flashback,Liu Zhen,0,0,0,,What you mean to say is...?
+Dialogue: 0,0:16:12.97,0:16:16.39,Flashback,Micky,0,0,0,,Heroes who leave their mark in history \Noften come from eras of chaos.
+Dialogue: 0,0:16:17.45,0:16:22.92,Flashback,Micky,0,0,0,,So, having more players enter the \Nscene may not be a bad thing.
+Dialogue: 0,0:16:38.97,0:16:40.32,Main,Wang Nuonuo,0,0,0,,So cute!
+Dialogue: 0,0:16:41.31,0:16:44.86,Main,Little Johnny,0,0,0,,This is my son, Big Johnny! \NHe may look cute now,
+Dialogue: 0,0:16:44.86,0:16:46.70,Main,Little Johnny,0,0,0,,but no one can stop him \Nwhen he throws a tantrum.
+Dialogue: 0,0:16:48.04,0:16:50.90,Main,Wang Nuonuo,0,0,0,,Sorry for suddenly attacking \Nyou guys earlier.
+Dialogue: 0,0:16:50.90,0:16:54.75,Main,Loli,0,0,0,,What do you mean, "suddenly"?! \NI followed the signal to the location
+Dialogue: 0,0:16:54.75,0:16:56.12,Main,Loli,0,0,0,,where I found that bastard!
+Dialogue: 0,0:16:57.40,0:17:01.27,Main,Luo Tong,0,0,0,,I didn't tell everyone about \Nyour escorting me in secret.
+Dialogue: 0,0:17:01.27,0:17:03.47,Main,Luo Tong,0,0,0,,I didn't expect it to end \Nup in such a mess.
+Dialogue: 0,0:17:03.74,0:17:04.99,Main,Luo Tong,0,0,0,,My apologies.
+Dialogue: 0,0:17:09.37,0:17:11.37,Main,Little Johnny,0,0,0,,Did Ghostblade anger you somehow?
+Dialogue: 0,0:17:11.37,0:17:14.31,Main,Loli,0,0,0,,He's a voyeur, \Na stalker, a big pervert!
+Dialogue: 0,0:17:14.31,0:17:17.81,Main,Loli,0,0,0,,He's been stalking Nuonuo for a while, now! \NMaybe for a few years, even!
+Dialogue: 0,0:17:18.14,0:17:22.33,Italics,Little Johnny,0,0,0,,There's no way! He's such an \Nunderstanding, compassionate person.
+Dialogue: 0,0:17:22.33,0:17:23.84,Italics,Little Johnny,0,0,0,,He wouldn't do that.
+Dialogue: 0,0:17:25.70,0:17:27.43,Italics,Little Johnny,0,0,0,,I understand now!
+Dialogue: 0,0:17:27.43,0:17:30.35,Italics,Little Johnny,0,0,0,,His special powers make it so \Nthat even if he falls for someone,
+Dialogue: 0,0:17:30.35,0:17:33.62,Italics,Little Johnny,0,0,0,,he can't express it in words, \Nso he can only show it through action.
+Dialogue: 0,0:17:33.62,0:17:35.42,Italics,Little Johnny,0,0,0,,No wonder!
+Dialogue: 0,0:17:35.42,0:17:38.85,Italics,Little Johnny,0,0,0,,Then allow me to express \Nyour love for you, Ghostblade!
+Dialogue: 0,0:17:50.44,0:17:52.97,Main,Luo Tong,0,0,0,,First, I have to scold Loli.
+Dialogue: 0,0:17:52.97,0:17:54.87,Main,Luo Tong,0,0,0,,You acted too impulsively.
+Dialogue: 0,0:17:54.87,0:17:56.43,Main,Loli,0,0,0,,I was just punishing crime with justice!
+Dialogue: 0,0:17:56.43,0:18:00.03,Main,Loli,0,0,0,,Who'd've known Ghostblade was the creep \Nstalking Nuonuo all this time?!
+Dialogue: 0,0:18:00.03,0:18:02.40,Italics,Little Johnny,0,0,0,,Ghostblade, you...
+Dialogue: 0,0:18:02.74,0:18:05.36,Main,Luo Tong,0,0,0,,Ghostblade, is what they're saying true?
+Dialogue: 0,0:18:06.63,0:18:09.41,Italics,Little Johnny,0,0,0,,Ghostblade, you can't admit to that!
+Dialogue: 0,0:18:11.49,0:18:12.66,Main,Loli,0,0,0,,See, Dad? I wasn't making it up!
+Dialogue: 0,0:18:12.99,0:18:14.59,Italics,Little Johnny,0,0,0,,Ghostblade...!
+Dialogue: 0,0:18:14.59,0:18:18.36,Italics,Little Johnny,0,0,0,,Why are you choosing to shoulder all the \Nblame for this misunderstanding?!
+Dialogue: 0,0:18:18.36,0:18:19.89,Italics,Little Johnny,0,0,0,,I'll back you up!
+Dialogue: 0,0:18:19.89,0:18:21.12,Italics,Wang Nuonuo,0,0,0,,Why would it be him...
+Dialogue: 0,0:18:21.12,0:18:22.38,Main,Little Johnny,0,0,0,,Oh! No wonder!
+Dialogue: 0,0:18:22.84,0:18:26.23,Main,Little Johnny,0,0,0,,That explains the look of deep thought in his\Neyes while we discussed emotional problems!
+Dialogue: 0,0:18:29.02,0:18:33.18,Main,Little Johnny,0,0,0,,When we got deep into it, he even \Nplayed Lucky Cyan's "My Color"!
+Dialogue: 0,0:18:33.18,0:18:36.28,Main,Loli,0,0,0,,Isn't that Nuonuo's favorite song?
+Dialogue: 0,0:18:38.18,0:18:42.13,Main,Little Johnny,0,0,0,,Do you think he's been secretly noting \Ndown Nuonuo's hobbies and preferences?
+Dialogue: 0,0:18:42.13,0:18:43.95,Main,Loli,0,0,0,,You're right! That's very likely!
+Dialogue: 0,0:18:43.95,0:18:46.46,Main,Loli,0,0,0,,What other potential clues can you think of?
+Dialogue: 0,0:18:46.46,0:18:50.11,Italics,Little Johnny,0,0,0,,This way, everyone will be able to \Nsense your devoted love for Nuonuo!
+Dialogue: 0,0:18:50.11,0:18:52.07,Main,Little Johnny,0,0,0,,He has a whisper flower in his car!
+Dialogue: 0,0:18:52.07,0:18:53.99,Main,Loli,0,0,0,,That's also Nuonuo's favorite flower!
+Dialogue: 0,0:18:53.99,0:18:56.04,Italics,Little Johnny,0,0,0,,Nice follow-up, Loli!
+Dialogue: 0,0:18:56.04,0:18:59.91,Italics,Little Johnny,0,0,0,,I bet you're starting to understand \NGhostblade's hard work now, too!
+Dialogue: 0,0:19:00.31,0:19:01.91,Main,Little Johnny,0,0,0,,Why do you think he's doing all this?!
+Dialogue: 0,0:19:01.91,0:19:06.21,Main,Loli,0,0,0,,He's probably doing all this to \Nimmerse himself in Nuonuo's life!
+Dialogue: 0,0:19:06.66,0:19:09.42,Italics,Little Johnny,0,0,0,,Wait a second! Your interpretation \Nstill makes him a creep!
+Dialogue: 0,0:19:10.11,0:19:11.55,Main,Luo Tong,0,0,0,,All right, all right.
+Dialogue: 0,0:19:11.90,0:19:13.83,Main,Luo Tong,0,0,0,,You two kids should settle \Ndown for a minute.
+Dialogue: 0,0:19:16.35,0:19:18.52,Main,Luo Tong,0,0,0,,Ghostblade, come with me.
+Dialogue: 0,0:19:21.34,0:19:25.26,Italics,Little Johnny,0,0,0,,I'm sorry, Ghostblade! \NMy teammate was too much of a scrub,
+Dialogue: 0,0:19:25.26,0:19:27.43,Italics,Little Johnny,0,0,0,,I couldn't carry them alone as a support!
+Dialogue: 0,0:19:32.38,0:19:36.25,Flashback,Liu Zhen,0,0,0,,It looks like you had already anticipated \Nthis survey operation would turn into a mess,
+Dialogue: 0,0:19:36.25,0:19:39.87,Flashback,Liu Zhen,0,0,0,,so you chose to keep your distance \Nand observe the fight from afar.
+Dialogue: 0,0:19:41.68,0:19:47.71,Flashback,Micky,0,0,0,,As a businessman, how could I possibly \Nmiss out on a good opportunity for gains?
+Dialogue: 0,0:19:48.51,0:19:49.62,Flashback,Liu,0,0,0,,You—
+Dialogue: 0,0:19:51.34,0:19:52.38,Flashback,Micky,0,0,0,,Come in.
+Dialogue: 0,0:19:54.17,0:19:57.26,Flashback,Micky,0,0,0,,Uncle Micky, did you need me for something?
+Dialogue: 0,0:19:58.24,0:19:59.47,Flashback,Liu Zhen,0,0,0,,What are you doing here?
+Dialogue: 0,0:19:59.47,0:20:02.77,Flashback,Micky,0,0,0,,Oh, come in! Would you like some coffee?
+Dialogue: 0,0:20:02.77,0:20:06.90,Flashback,Micky,0,0,0,,Oh, that's right. You've only \Njust recovered. Nevermind.
+Dialogue: 0,0:20:06.90,0:20:09.60,Flashback,Micky,0,0,0,,So, how are you? \NHave you been feeling better recently?
+Dialogue: 0,0:20:09.60,0:20:11.27,Flashback,Queen,0,0,0,,I'm pretty much recovered.
+Dialogue: 0,0:20:11.27,0:20:13.42,Flashback,Queen,0,0,0,,I'm preparing for the \Nupcoming ranking tournament.
+Dialogue: 0,0:20:14.15,0:20:15.78,Flashback,Queen,0,0,0,,Dad, what are you also doing here?
+Dialogue: 0,0:20:16.26,0:20:19.83,Flashback,Liu Zhen,0,0,0,,Oh, your Uncle Micky wanted to \Ntalk to me about some things.
+Dialogue: 0,0:20:19.83,0:20:22.87,Flashback,Micky,0,0,0,,Yes, I was afraid you'd be bored \Nout of your mind in recuperation.
+Dialogue: 0,0:20:22.87,0:20:26.13,Flashback,Micky,0,0,0,,Your dad and I were discussing organizing\Na vacation for you in the suburbs.
+Dialogue: 0,0:20:27.29,0:20:28.38,Flashback,Queen,0,0,0,,Suburbs?
+Dialogue: 0,0:20:29.21,0:20:30.12,Flashback,Queen,0,0,0,,Where?
+Dialogue: 0,0:20:30.12,0:20:33.49,Flashback,Micky,0,0,0,,Just right near the location of \Nthe alien spaceship wreckage.
+Dialogue: 0,0:20:33.49,0:20:37.14,Flashback,Micky,0,0,0,,It's still up to your dad \Nto agree to this, though.
+Dialogue: 0,0:20:42.59,0:20:45.30,Main,Loli,0,0,0,,I envy you! You get to be yourself!
+Dialogue: 0,0:20:45.30,0:20:48.96,Main,Loli,0,0,0,,You became a hero at such a young age!
+Dialogue: 0,0:20:48.96,0:20:51.21,Main,Little Johnny,0,0,0,,It's not what you think!
+Dialogue: 0,0:20:51.21,0:20:54.32,Main,Little Johnny,0,0,0,,I have my own difficult reasons, too!
+Dialogue: 0,0:21:00.91,0:21:02.01,Main,Little Johnny,0,0,0,,Big Johnny!
+Dialogue: 0,0:21:02.01,0:21:04.12,Main,Little Johnny,0,0,0,,Big Johnny, where are you going?
+Dialogue: 0,0:21:08.06,0:21:10.30,Main,Little Johnny,0,0,0,,Big Johnny! Big Johnny!
+Dialogue: 0,0:21:10.30,0:21:13.20,Main,Little Johnny,0,0,0,,Are you leaving me, too? Come back!
+Dialogue: 0,0:21:17.45,0:21:18.65,Main,Little Johnny,0,0,0,,This is...
+Dialogue: 0,0:21:19.47,0:21:20.51,Main,Little Johnny,0,0,0,,home?
+Dialogue: 0,0:21:25.45,0:21:28.12,Flashback,Sheng,0,0,0,,Don't just stare. Come on, give me a hand.
+Dialogue: 0,0:21:30.12,0:21:31.16,Main,Little Johnny,0,0,0,,Dad!
+Dialogue: 0,0:21:39.23,0:21:41.76,Main,Little Johnny,0,0,0,,Dad! Where are you?
+Dialogue: 0,0:21:41.76,0:21:43.66,Main,Little Johnny,0,0,0,,I miss home!
+Dialogue: 0,0:21:43.66,0:21:44.70,Main,Little Johnny,0,0,0,,Dad!
+Dialogue: 0,0:21:47.61,0:21:48.69,Main,Little Johnny,0,0,0,,These marks...
+Dialogue: 0,0:21:52.93,0:21:54.80,Main,Little Johnny,0,0,0,,No... No!
+Dialogue: 0,0:21:55.15,0:21:56.87,Main,Little Johnny,0,0,0,,Dad! Wait for us!
+Dialogue: 0,0:21:57.53,0:21:58.87,Main,Little Johnny,0,0,0,,We're coming to save you!
+
+ 

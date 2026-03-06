@@ -1,0 +1,531 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:02.01,0:00:03.55,Default,,0,0,0,,{\b1}[Big Johnny (monster) roars]{\b0}
+Dialogue: 1,0:00:03.60,0:00:05.81,Default,,0,0,0,,{\b1}[wind gusting]{\b0}
+Dialogue: 1,0:00:10.23,0:00:11.40,Default,,0,0,0,,{\b1}[VORTEX]\NHuh!{\b0}
+Dialogue: 1,0:00:11.44,0:00:13.61,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:19.57,0:00:20.70,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:00:20.74,0:00:22.32,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:22.37,0:00:24.95,Default,,0,0,0,,{\b1}[roars]{\b0}
+Dialogue: 1,0:00:28.33,0:00:31.08,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:33.54,0:00:35.71,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:00:35.75,0:00:38.17,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:43.64,0:00:44.97,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:00:45.01,0:00:47.47,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:48.68,0:00:50.73,Default,,0,0,0,,{\b1}[rumbling]{\b0}
+Dialogue: 1,0:00:51.77,0:00:53.44,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:00:53.48,0:00:55.82,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:57.53,0:00:59.07,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:00:59.11,0:01:00.53,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:01:00.57,0:01:02.49,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:04.95,0:01:06.83,Default,,0,0,0,,{\b1}-[roars]\N-[Vortex groans]{\b0}
+Dialogue: 1,0:01:06.87,0:01:09.29,Default,,0,0,0,,{\b1}-[thuds]\N-[groans]{\b0}
+Dialogue: 1,0:01:09.75,0:01:11.62,Default,,0,0,0,,{\b1}[rumbling]{\b0}
+Dialogue: 1,0:01:13.54,0:01:15.54,Default,,0,0,0,,{\b1}[roars]{\b0}
+Dialogue: 1,0:01:15.59,0:01:16.96,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:01:17.00,0:01:18.71,Default,,0,0,0,,{\b1}[rumbling]{\b0}
+Dialogue: 1,0:01:18.76,0:01:20.42,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:01:20.46,0:01:22.26,Default,,0,0,0,,{\b1}[roars]{\b0}
+Dialogue: 1,0:01:24.89,0:01:26.89,Default,,0,0,0,,{\b1}[Big Johnny (monster) growls]{\b0}
+Dialogue: 1,0:01:26.93,0:01:28.72,Default,,0,0,0,,{\b1}Ah!{\b0}
+Dialogue: 1,0:01:29.93,0:01:31.27,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:01:31.31,0:01:33.14,Default,,0,0,0,,{\b1}You're done for!{\b0}
+Dialogue: 1,0:01:36.52,0:01:38.23,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:01:40.11,0:01:41.65,Default,,0,0,0,,{\b1}[scoffs]{\b0}
+Dialogue: 1,0:01:42.78,0:01:45.11,Default,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:01:45.16,0:01:46.91,Default,,0,0,0,,{\b1}[LITTLE JOHNNY (YOUNG)]\NHey!{\b0}
+Dialogue: 1,0:01:47.62,0:01:49.62,Default,,0,0,0,,{\b1}[Big Johnny (monster) growls]{\b0}
+Dialogue: 1,0:01:51.08,0:01:53.04,Default,,0,0,0,,{\b1}Ah?\NUh!{\b0}
+Dialogue: 1,0:01:53.08,0:01:54.21,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:01:54.25,0:01:57.42,Default,,0,0,0,,{\b1}You...impudent beast!{\b0}
+Dialogue: 1,0:01:57.46,0:01:58.75,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:01:58.80,0:02:00.92,Default,,0,0,0,,{\b1}[roars]{\b0}
+Dialogue: 1,0:02:00.96,0:02:02.17,Default,,0,0,0,,{\b1}[VORTEX]\NWhatever comes next,{\b0}
+Dialogue: 1,0:02:02.21,0:02:04.38,Default,,0,0,0,,{\b1}know you brought it\Non yourself!{\b0}
+Dialogue: 1,0:02:05.30,0:02:08.35,Default,,0,0,0,,{\b1}-Big Johnny!\N-[VORTEX] Disappear!{\b0}
+Dialogue: 1,0:02:11.60,0:02:12.94,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:02:12.98,0:02:14.35,Default,,0,0,0,,{\b1}What?{\b0}
+Dialogue: 1,0:02:14.39,0:02:15.81,Default,,0,0,0,,{\b1}But how?{\b0}
+Dialogue: 1,0:02:16.85,0:02:19.15,Default,,0,0,0,,{\b1}No, don't come any closer!{\b0}
+Dialogue: 1,0:02:19.19,0:02:21.19,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:02:22.19,0:02:23.86,Default,,0,0,0,,{\b1}Ahh!\N[thuds]{\b0}
+Dialogue: 1,0:02:23.90,0:02:26.32,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:02:29.03,0:02:30.20,Default,,0,0,0,,{\b1}[coughs]{\b0}
+Dialogue: 1,0:02:30.24,0:02:32.87,Default,,0,0,0,,{\b1}What powers\Ndoes this mongrel have?{\b0}
+Dialogue: 1,0:02:32.91,0:02:35.37,Default,,0,0,0,,{\b1}[thwacks]{\b0}
+Dialogue: 1,0:02:38.84,0:02:39.88,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:02:39.92,0:02:41.30,Default,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:02:41.34,0:02:44.17,Default,,0,0,0,,{\b1}It crushed Vortex like a bug.\NIsn't he X?{\b0}
+Dialogue: 1,0:02:44.30,0:02:47.18,Default,,0,0,0,,{\b1}[BOY 17A] The top ranked hero\Nlost to a monster?{\b0}
+Dialogue: 1,0:02:48.01,0:02:50.39,Default,,0,0,0,,{\b1}[Big Johnny (monster) growls]{\b0}
+Dialogue: 1,0:02:54.39,0:02:56.48,Default,,0,0,0,,{\b1}[MALE 17E]\NIt's coming for us! Run!{\b0}
+Dialogue: 1,0:02:57.10,0:02:59.61,Default,,0,0,0,,{\b1}[WILLA (YOUNG)]\NHey! You stay back!{\b0}
+Dialogue: 1,0:03:00.19,0:03:01.48,Default,,0,0,0,,{\b1}[stomping]{\b0}
+Dialogue: 1,0:03:01.52,0:03:03.36,Default,,0,0,0,,{\b1}Enough!{\b0}
+Dialogue: 1,0:03:05.11,0:03:07.16,Default,,0,0,0,,{\b1}[trembling]{\b0}
+Dialogue: 1,0:03:08.53,0:03:11.74,Default,,0,0,0,,{\b1}Big Johnny!\NNobody's gonna hurt us now!{\b0}
+Dialogue: 1,0:03:12.66,0:03:15.29,Default,,0,0,0,,{\b1}Good boy!\NYou did great!{\b0}
+Dialogue: 1,0:03:15.33,0:03:16.83,Default,,0,0,0,,{\b1}But, please!{\b0}
+Dialogue: 1,0:03:16.87,0:03:19.67,Default,,0,0,0,,{\b1}You've gotta stop tearing\Nthis place to shreds!{\b0}
+Dialogue: 1,0:03:19.71,0:03:21.17,Default,,0,0,0,,{\b1}[roars]{\b0}
+Dialogue: 1,0:03:21.21,0:03:22.59,Default,,0,0,0,,{\b1}[LITTLE JOHNNY (YOUNG)]\NThey'll take you away!{\b0}
+Dialogue: 1,0:03:23.55,0:03:27.63,Default,,0,0,0,,{\b1}You're the only family I've got\NI can't lose you, too!{\b0}
+Dialogue: 1,0:03:29.34,0:03:30.47,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:03:30.51,0:03:31.89,Default,,0,0,0,,{\b1}You're upset right now.{\b0}
+Dialogue: 1,0:03:31.93,0:03:33.39,Default,,0,0,0,,{\b1}That's good! 'Cause{\b0}
+Dialogue: 1,0:03:33.43,0:03:34.39,Default,,0,0,0,,{\b1}[LITTLE JOHNNY (YOUNG), SHENG]\Nthere's value...{\b0}
+Dialogue: 1,0:03:34.43,0:03:35.64,Default,,0,0,0,,{\b1}in the sorrow we feel!{\b0}
+Dialogue: 1,0:03:36.19,0:03:38.06,Default,,0,0,0,,{\b1}It doesn't bring\Nback what we've lost.{\b0}
+Dialogue: 1,0:03:38.10,0:03:40.06,Default,,0,0,0,,{\b1}[SHENG]\NIt reminds us of what we need.{\b0}
+Dialogue: 1,0:03:40.77,0:03:42.44,Default,,0,0,0,,{\b1}So, remember...{\b0}
+Dialogue: 1,0:03:42.48,0:03:45.69,Default,,0,0,0,,{\b1}[TOGETHER] When we're sad,\Nwe need to cry our hearts out!{\b0}
+Dialogue: 1,0:03:46.70,0:03:49.99,Default,,0,0,0,,{\b1}But afterwards,\Nremember hope lives.{\b0}
+Dialogue: 1,0:03:50.03,0:03:52.20,Default,,0,0,0,,{\b1}[LITTLE JOHNNY (YOUNG)]\NIn the power of a smile!{\b0}
+Dialogue: 1,0:03:54.83,0:03:57.62,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:04:02.13,0:04:04.42,Default,,0,0,0,,{\b1}-[Big Johnny squeaks]\N-[Little Johnny (young) gasps]{\b0}
+Dialogue: 1,0:04:05.76,0:04:07.09,Default,,0,0,0,,{\b1}Ugh!{\b0}
+Dialogue: 1,0:04:07.13,0:04:08.72,Default,,0,0,0,,{\b1}[crying]{\b0}
+Dialogue: 1,0:04:09.34,0:04:14.22,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:04:18.35,0:04:20.02,Default,,0,0,0,,{\b1}[FEMALE NEWS REPORTER 13A]\NHero Vortex was called in{\b0}
+Dialogue: 1,0:04:20.06,0:04:23.11,Default,,0,0,0,,{\b1}to slay a monster wreaking\Nhavoc on a peaceful village.{\b0}
+Dialogue: 1,0:04:23.15,0:04:26.11,Default,,0,0,0,,{\b1}According to eyewitness reports\Nit wasn't Vortex,{\b0}
+Dialogue: 1,0:04:26.15,0:04:27.53,Default,,0,0,0,,{\b1}but a local nine-year-old boy{\b0}
+Dialogue: 1,0:04:27.57,0:04:29.20,Default,,0,0,0,,{\b1}who was able\Nto tame the creature.{\b0}
+Dialogue: 1,0:04:29.24,0:04:30.82,Default,,0,0,0,,{\b1}The hero was gravely wounded.{\b0}
+Dialogue: 1,0:04:30.86,0:04:33.45,Default,,0,0,0,,{\b1}Details on the incident\Nare still unfolding.{\b0}
+Dialogue: 1,0:04:33.49,0:04:36.33,Default,,0,0,0,,{\b1}Sources indicate that Vortex\Nremains hospitalized,{\b0}
+Dialogue: 1,0:04:36.37,0:04:38.08,Default,,0,0,0,,{\b1}though the extent\Nof his injuries is{\b0}
+Dialogue: 1,0:04:38.12,0:04:39.41,Default,,0,0,0,,{\b1}-still unknown to the public.\N[MALE 18A] That's insane,{\b0}
+Dialogue: 1,0:04:39.46,0:04:40.92,Default,,0,0,0,,{\b1}a nine-year-old\Nbeat the monster,{\b0}
+Dialogue: 1,0:04:40.96,0:04:43.04,Default,,0,0,0,,{\b1}but the number one hero\Ngot his ass kicked!{\b0}
+Dialogue: 1,0:04:43.08,0:04:45.17,Default,,0,0,0,,{\b1}[FEMALE 18A] Really?\NHow embarrassing!{\b0}
+Dialogue: 1,0:04:45.21,0:04:47.34,Default,,0,0,0,,{\b1}[MALE 18B] Kid must have\Nsome skill, I'm impressed!{\b0}
+Dialogue: 1,0:04:47.38,0:04:48.76,Default,,0,0,0,,{\b1}[FEMALE 18B]\NOoh, I bet he could develop{\b0}
+Dialogue: 1,0:04:48.80,0:04:50.30,Default,,0,0,0,,{\b1}some cool abilities!{\b0}
+Dialogue: 1,0:04:50.34,0:04:52.14,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:04:53.34,0:04:55.51,Default,,0,0,0,,{\b1}[FEMALE 18A] Little Johnny,\Nthe world wants to know{\b0}
+Dialogue: 1,0:04:55.56,0:04:57.35,Default,,0,0,0,,{\b1}-is Hero Sheng your father?\N-[rain splattering]{\b0}
+Dialogue: 1,0:04:57.39,0:04:58.77,Default,,0,0,0,,{\b1}[MALE 18A] What is your\Nrelationship with the creature?{\b0}
+Dialogue: 1,0:04:58.81,0:05:00.35,Default,,0,0,0,,{\b1}[MALE 18B]\NLittle Johnny! Focus News!{\b0}
+Dialogue: 1,0:05:00.39,0:05:02.56,Default,,0,0,0,,{\b1}Have you always been\Nable to talk to animals?{\b0}
+Dialogue: 1,0:05:02.60,0:05:04.56,Default,,0,0,0,,{\b1}Did your father teach you?{\b0}
+Dialogue: 1,0:05:04.61,0:05:07.57,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:05:08.28,0:05:09.82,Default,,0,0,0,,{\b1}[LITTLE JOHNNY (YOUNG)]\NThere are a lot of questions{\b0}
+Dialogue: 1,0:05:09.86,0:05:11.28,Default,,0,0,0,,{\b1}I want answered, too.{\b0}
+Dialogue: 1,0:05:12.16,0:05:13.91,Default,,0,0,0,,{\b1}-[MALE 18A] He's coming out!\N-[FEMALE 18A] There he is!{\b0}
+Dialogue: 1,0:05:13.95,0:05:16.70,Default,,0,0,0,,{\b1}[LITTLE JOHNNY (YOUNG)]\NThat's why I have to see him.{\b0}
+Dialogue: 1,0:05:16.74,0:05:19.37,Default,,0,0,0,,{\b1}With the boy's identity\Nat the center of much debate,{\b0}
+Dialogue: 1,0:05:19.41,0:05:22.17,Default,,0,0,0,,{\b1}the public has a renewed\Ninterest in the Hero Sheng.{\b0}
+Dialogue: 1,0:05:22.21,0:05:24.58,Default,,0,0,0,,{\b1}[VORTEX] [grunts]\NDamn him!{\b0}
+Dialogue: 1,0:05:25.92,0:05:29.05,Default,,0,0,0,,{\b1}Not only did that louse think\Nhe was too good to help me,{\b0}
+Dialogue: 1,0:05:29.09,0:05:31.05,Default,,0,0,0,,{\b1}he left an obnoxious\Nlittle bastard{\b0}
+Dialogue: 1,0:05:31.09,0:05:33.30,Default,,0,0,0,,{\b1}and his deadly toy\Nfor me to deal with!{\b0}
+Dialogue: 1,0:05:33.34,0:05:35.18,Default,,0,0,0,,{\b1}[door glides open]{\b0}
+Dialogue: 1,0:05:35.89,0:05:38.39,Default,,0,0,0,,{\b1}Leave me be,\Nno more visitors.{\b0}
+Dialogue: 1,0:05:38.43,0:05:40.43,Default,,0,0,0,,{\b1}-[LITTLE JOHNNY] It's me.\N-[gasps]{\b0}
+Dialogue: 1,0:05:40.47,0:05:41.94,Default,,0,0,0,,{\b1}You brat!{\b0}
+Dialogue: 1,0:05:41.98,0:05:43.52,Default,,0,0,0,,{\b1}Why are you here?{\b0}
+Dialogue: 1,0:05:43.56,0:05:45.19,Default,,0,0,0,,{\b1}I heard you talking.{\b0}
+Dialogue: 1,0:05:45.23,0:05:48.02,Default,,0,0,0,,{\b1}My dad's death,\Nwere you involved?{\b0}
+Dialogue: 1,0:05:48.07,0:05:50.11,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:05:50.15,0:05:52.78,Default,,0,0,0,,{\b1}You know I'm the\Nnumber one hero, right?{\b0}
+Dialogue: 1,0:05:52.82,0:05:55.32,Default,,0,0,0,,{\b1}Why would I get my hands dirty\Nfor some washed up,{\b0}
+Dialogue: 1,0:05:55.36,0:05:56.95,Default,,0,0,0,,{\b1}second-rate loser?{\b0}
+Dialogue: 1,0:05:58.78,0:06:00.83,Default,,0,0,0,,{\b1}Because you still needed him.{\b0}
+Dialogue: 1,0:06:00.87,0:06:02.41,Default,,0,0,0,,{\b1}Rank two.{\b0}
+Dialogue: 1,0:06:02.45,0:06:05.00,Default,,0,0,0,,{\b1}You needed my dad\Nto beat Phobiaclone.{\b0}
+Dialogue: 1,0:06:05.54,0:06:06.67,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:06:06.71,0:06:08.00,Default,,0,0,0,,{\b1}That's enough!{\b0}
+Dialogue: 1,0:06:08.05,0:06:10.05,Default,,0,0,0,,{\b1}You better keep\Nyour damn mouth shut!{\b0}
+Dialogue: 1,0:06:10.59,0:06:12.67,Default,,0,0,0,,{\b1}Now, get out of my sight,\Nor I'll...{\b0}
+Dialogue: 1,0:06:12.72,0:06:14.09,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:06:14.13,0:06:15.97,Default,,0,0,0,,{\b1}[coughs]{\b0}
+Dialogue: 1,0:06:22.81,0:06:23.81,Default,,0,0,0,,{\b1}Get out.{\b0}
+Dialogue: 1,0:06:23.85,0:06:25.27,Default,,0,0,0,,{\b1}[breathing heavily]{\b0}
+Dialogue: 1,0:06:25.31,0:06:26.39,Default,,0,0,0,,{\b1}Get out!{\b0}
+Dialogue: 1,0:06:26.44,0:06:28.19,Default,,0,0,0,,{\b1}[breathing heavily]{\b0}
+Dialogue: 1,0:06:28.86,0:06:31.44,Default,,0,0,0,,{\b1}So long.\NAnd thanks.{\b0}
+Dialogue: 1,0:06:31.48,0:06:33.11,Default,,0,0,0,,{\b1}I just signed with FOMO.{\b0}
+Dialogue: 1,0:06:34.15,0:06:35.28,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:06:35.32,0:06:36.45,Default,,0,0,0,,{\b1}What did you say?{\b0}
+Dialogue: 1,0:06:36.49,0:06:37.70,Default,,0,0,0,,{\b1}[LITTLE JOHNNY (YOUNG)]\NGoodbye.{\b0}
+Dialogue: 1,0:06:37.74,0:06:39.70,Default,,0,0,0,,{\b1}I'll get your answer\Nsoon enough.{\b0}
+Dialogue: 1,0:06:40.20,0:06:42.66,Default,,0,0,0,,{\b1}-Maybe on the tournament stage.\N-[gasps]{\b0}
+Dialogue: 1,0:06:42.70,0:06:46.83,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:06:46.92,0:06:49.50,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:06:49.84,0:06:53.05,Default,,0,0,0,,{\b1}-[doors glide shut]\N-[Vortex laughing]{\b0}
+Dialogue: 1,0:06:56.51,0:06:58.51,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:06:58.55,0:07:00.89,Default,,0,0,0,,{\b1}[Big Johnny squeaks]{\b0}
+Dialogue: 1,0:07:00.93,0:07:03.02,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NCome on. No, no.{\b0}
+Dialogue: 1,0:07:03.77,0:07:05.64,Default,,0,0,0,,{\b1}Ah, ah, no.{\b0}
+Dialogue: 1,0:07:05.69,0:07:07.69,Default,,0,0,0,,{\b1}We got to do this, come on.{\b0}
+Dialogue: 1,0:07:07.73,0:07:09.44,Default,,0,0,0,,{\b1}Here we go.{\b0}
+Dialogue: 1,0:07:10.27,0:07:11.36,Default,,0,0,0,,{\b1}-[laughs]\N-[cheers]{\b0}
+Dialogue: 1,0:07:11.40,0:07:13.11,Default,,0,0,0,,{\b1}Yeah, ya boy is on top!{\b0}
+Dialogue: 1,0:07:13.15,0:07:15.20,Default,,0,0,0,,{\b1}And the title's still mine!{\b0}
+Dialogue: 1,0:07:15.24,0:07:16.40,Default,,0,0,0,,{\b1}Schweet!{\b0}
+Dialogue: 1,0:07:16.45,0:07:18.07,Default,,0,0,0,,{\b1}[LIU]\NEnough.{\b0}
+Dialogue: 1,0:07:18.12,0:07:20.87,Default,,0,0,0,,{\b1}You should focus\Non your real-life tournament.{\b0}
+Dialogue: 1,0:07:21.66,0:07:23.62,Default,,0,0,0,,{\b1}-[LITTLE JOHNNY] Hm?\N-[Big Johnny squeaks]{\b0}
+Dialogue: 1,0:07:23.66,0:07:25.54,Default,,0,0,0,,{\b1}Pull yourself together.{\b0}
+Dialogue: 1,0:07:25.58,0:07:26.96,Default,,0,0,0,,{\b1}With this latest slump,{\b0}
+Dialogue: 1,0:07:27.00,0:07:29.71,Default,,0,0,0,,{\b1}you could lose\Nyour rank entirely.{\b0}
+Dialogue: 1,0:07:29.75,0:07:31.09,Default,,0,0,0,,{\b1}[Little Johnny yawns]{\b0}
+Dialogue: 1,0:07:31.13,0:07:32.88,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NOh, nice.{\b0}
+Dialogue: 1,0:07:32.92,0:07:34.42,Default,,0,0,0,,{\b1}So, I'm still ranked right now?{\b0}
+Dialogue: 1,0:07:34.46,0:07:36.46,Default,,0,0,0,,{\b1}[LIU]\NDon't joke about this.{\b0}
+Dialogue: 1,0:07:36.51,0:07:39.97,Default,,0,0,0,,{\b1}Mr. Zac has put too much\Nof his time and money into you.{\b0}
+Dialogue: 1,0:07:40.01,0:07:42.39,Default,,0,0,0,,{\b1}Yeah, heard that one before.{\b0}
+Dialogue: 1,0:07:42.43,0:07:44.06,Default,,0,0,0,,{\b1}Lay off.{\b0}
+Dialogue: 1,0:07:44.10,0:07:47.44,Default,,0,0,0,,{\b1}I work stupid hard to fulfill\Nall your crazy demands.{\b0}
+Dialogue: 1,0:07:48.10,0:07:49.73,Default,,0,0,0,,{\b1}Whose demands?{\b0}
+Dialogue: 1,0:07:49.77,0:07:51.19,Default,,0,0,0,,{\b1}The entire team was designed{\b0}
+Dialogue: 1,0:07:51.23,0:07:53.82,Default,,0,0,0,,{\b1}around your strengths\Nand characteristics.{\b0}
+Dialogue: 1,0:07:54.32,0:07:55.94,Default,,0,0,0,,{\b1}Whatever.{\b0}
+Dialogue: 1,0:07:55.99,0:07:57.82,Default,,0,0,0,,{\b1}Our one strength\Nis dancing around{\b0}
+Dialogue: 1,0:07:57.86,0:07:59.53,Default,,0,0,0,,{\b1}like cutesy mascots.{\b0}
+Dialogue: 1,0:07:59.57,0:08:00.82,Default,,0,0,0,,{\b1}Years of this,{\b0}
+Dialogue: 1,0:08:00.87,0:08:02.53,Default,,0,0,0,,{\b1}and we haven't been\Nin a real fight.{\b0}
+Dialogue: 1,0:08:02.57,0:08:05.41,Default,,0,0,0,,{\b1}Our rank topped out\Nat fif-freaking-teen.{\b0}
+Dialogue: 1,0:08:05.45,0:08:08.96,Default,,0,0,0,,{\b1}We show up to take\Nsome pictures, smile.{\b0}
+Dialogue: 1,0:08:09.00,0:08:10.50,Default,,0,0,0,,{\b1}Film some ads.{\b0}
+Dialogue: 1,0:08:10.54,0:08:12.17,Default,,0,0,0,,{\b1}Smile.{\b0}
+Dialogue: 1,0:08:12.21,0:08:13.71,Default,,0,0,0,,{\b1}Meet some fans.{\b0}
+Dialogue: 1,0:08:13.75,0:08:15.05,Default,,0,0,0,,{\b1}Smile.{\b0}
+Dialogue: 1,0:08:15.09,0:08:16.67,Default,,0,0,0,,{\b1}[GIRL 18A]\NThis new toy is really cute!{\b0}
+Dialogue: 1,0:08:17.30,0:08:19.97,Default,,0,0,0,,{\b1}I was taught a smile\Nis what brings us hope.{\b0}
+Dialogue: 1,0:08:20.01,0:08:21.93,Default,,0,0,0,,{\b1}But my smile is painted on.{\b0}
+Dialogue: 1,0:08:22.59,0:08:24.14,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:08:24.18,0:08:27.27,Default,,0,0,0,,{\b1}If you hate doing this,\Nthen why did you lay it on{\b0}
+Dialogue: 1,0:08:27.31,0:08:29.31,Default,,0,0,0,,{\b1}so thick with Mr. Zac?{\b0}
+Dialogue: 1,0:08:30.35,0:08:33.48,Default,,0,0,0,,{\b1}Because I did want\Nto be a hero back then.{\b0}
+Dialogue: 1,0:08:34.73,0:08:37.78,Default,,0,0,0,,{\b1}But my reason came\Ncrashing down with that plane.{\b0}
+Dialogue: 1,0:08:40.53,0:08:42.37,Default,,0,0,0,,{\b1}[MALE NEWS REPORTER 18A]\NAt 9:26 this morning.{\b0}
+Dialogue: 1,0:08:42.41,0:08:45.99,Default,,0,0,0,,{\b1}a large passenger jet crashed\Ninto a forest near the city.{\b0}
+Dialogue: 1,0:08:46.04,0:08:48.62,Default,,0,0,0,,{\b1}Among the casualties\Nis Hero Vortex,{\b0}
+Dialogue: 1,0:08:48.66,0:08:50.96,Default,,0,0,0,,{\b1}who was sent to aid\Nthe jet's occupants.{\b0}
+Dialogue: 1,0:08:52.04,0:08:53.92,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:57.92,0:08:59.84,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NThe answer I was after.{\b0}
+Dialogue: 1,0:09:00.80,0:09:02.80,Default,,0,0,0,,{\b1}Is buried in the wreckage.{\b0}
+Dialogue: 1,0:09:05.14,0:09:07.26,Default,,0,0,0,,{\b1}Fine, you want a real fight?{\b0}
+Dialogue: 1,0:09:07.76,0:09:10.81,Default,,0,0,0,,{\b1}Here, a mission\Nwith some teeth.{\b0}
+Dialogue: 1,0:09:10.85,0:09:12.48,Default,,0,0,0,,{\b1}It's a big one.{\b0}
+Dialogue: 1,0:09:12.52,0:09:14.15,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:09:14.19,0:09:15.86,Default,,0,0,0,,{\b1}-[gasps]\N-[Big Johnny snoring]{\b0}
+Dialogue: 1,0:09:17.36,0:09:19.19,Default,,0,0,0,,{\b1}I'm working with Ghostblade?{\b0}
+Dialogue: 1,0:09:19.69,0:09:20.94,Default,,0,0,0,,{\b1}That's legit.{\b0}
+Dialogue: 1,0:09:20.99,0:09:22.82,Default,,0,0,0,,{\b1}An escort mission?{\b0}
+Dialogue: 1,0:09:22.86,0:09:25.66,Default,,0,0,0,,{\b1}[LUO TONG] The attack did cause\Na sample of Fear to leak out,{\b0}
+Dialogue: 1,0:09:25.70,0:09:27.83,Default,,0,0,0,,{\b1}but it hasn't\Nbecome widespread.{\b0}
+Dialogue: 1,0:09:28.91,0:09:31.62,Default,,0,0,0,,{\b1}The incident led\Nto a surprise discovery.{\b0}
+Dialogue: 1,0:09:31.66,0:09:34.54,Default,,0,0,0,,{\b1}There's a material that\Ncompletely suppresses Fear.{\b0}
+Dialogue: 1,0:09:34.58,0:09:36.71,Default,,0,0,0,,{\b1}It came from\Nan alien spacecraft.{\b0}
+Dialogue: 1,0:09:36.75,0:09:39.01,Default,,0,0,0,,{\b1}I gathered it from\Nthe site of a crash.{\b0}
+Dialogue: 1,0:09:39.05,0:09:42.05,Default,,0,0,0,,{\b1}Back then, we were more\Nfocused on the crash itself.{\b0}
+Dialogue: 1,0:09:42.67,0:09:44.55,Default,,0,0,0,,{\b1}I looked right past it.{\b0}
+Dialogue: 1,0:09:44.59,0:09:48.39,Default,,0,0,0,,{\b1}The alien material defies the\Nlaws of energy of our world.{\b0}
+Dialogue: 1,0:09:49.06,0:09:51.98,Default,,0,0,0,,{\b1}Including Fear,\Nand including Trust.{\b0}
+Dialogue: 1,0:09:52.02,0:09:53.64,Default,,0,0,0,,{\b1}Really?{\b0}
+Dialogue: 1,0:09:53.69,0:09:56.73,Default,,0,0,0,,{\b1}So, powers from Trust Value\Nwould be rendered useless?{\b0}
+Dialogue: 1,0:09:56.77,0:09:58.07,Default,,0,0,0,,{\b1}Interesting.{\b0}
+Dialogue: 1,0:09:58.11,0:10:00.61,Default,,0,0,0,,{\b1}Yes, so, we must take action.{\b0}
+Dialogue: 1,0:10:00.65,0:10:04.03,Default,,0,0,0,,{\b1}It's of paramount importance\NI survey the wreckage at once.{\b0}
+Dialogue: 1,0:10:09.66,0:10:12.37,Default,,0,0,0,,{\b1}Luo Tong,\Nwe accept your proposal.{\b0}
+Dialogue: 1,0:10:12.41,0:10:13.79,Default,,0,0,0,,{\b1}I'm glad to hear it.{\b0}
+Dialogue: 1,0:10:13.83,0:10:17.04,Default,,0,0,0,,{\b1}I'll go notify my team,\Nwe'll set out now!{\b0}
+Dialogue: 1,0:10:18.25,0:10:20.34,Default,,0,0,0,,{\b1}[phone vibrating]{\b0}
+Dialogue: 1,0:10:22.59,0:10:24.09,Default,,0,0,0,,{\b1}Speak.{\b0}
+Dialogue: 1,0:10:24.84,0:10:26.51,Default,,0,0,0,,{\b1}You have quite the ear on you.{\b0}
+Dialogue: 1,0:10:26.55,0:10:28.26,Default,,0,0,0,,{\b1}[Micky chuckles]{\b0}
+Dialogue: 1,0:10:28.30,0:10:31.31,Default,,0,0,0,,{\b1}When you make such a big move,\Nthe echo reaches far and wide.{\b0}
+Dialogue: 1,0:10:31.81,0:10:34.68,Default,,0,0,0,,{\b1}But I'm not calling\Nto lap up your information.{\b0}
+Dialogue: 1,0:10:34.73,0:10:38.23,Default,,0,0,0,,{\b1}Truth is, I have\Nsome intel of my own.{\b0}
+Dialogue: 1,0:10:39.40,0:10:41.57,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:10:43.69,0:10:45.28,Default,,0,0,0,,{\b1}[door opens]{\b0}
+Dialogue: 1,0:10:46.20,0:10:47.78,Default,,0,0,0,,{\b1}Understood.{\b0}
+Dialogue: 1,0:10:49.70,0:10:51.79,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:10:51.83,0:10:53.20,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NHey, Ghostblade.{\b0}
+Dialogue: 1,0:10:53.25,0:10:54.58,Default,,0,0,0,,{\b1}My name is Little Johnny.{\b0}
+Dialogue: 1,0:10:54.62,0:10:56.63,Default,,0,0,0,,{\b1}I'm a big fan of yours!{\b0}
+Dialogue: 1,0:10:57.38,0:10:59.46,Default,,0,0,0,,{\b1}I'm stoked to be\Non your team, man!{\b0}
+Dialogue: 1,0:10:59.50,0:11:00.88,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:11:01.88,0:11:04.76,Default,,0,0,0,,{\b1}-[growls]\N-[LITTLE JOHNNY] Big Johnny!{\b0}
+Dialogue: 1,0:11:06.22,0:11:10.05,Default,,0,0,0,,{\b1}Uhh, whoa, uh,\Nlittle nervy there?{\b0}
+Dialogue: 1,0:11:11.47,0:11:13.93,Default,,0,0,0,,{\b1}Hey, wait!\NYou're being super rude!{\b0}
+Dialogue: 1,0:11:13.98,0:11:15.27,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:11:15.31,0:11:17.73,Default,,0,0,0,,{\b1}Your man is a fine example\Nof the FOMO way.{\b0}
+Dialogue: 1,0:11:17.77,0:11:18.73,Default,,0,0,0,,{\b1}"Ever Carefree."{\b0}
+Dialogue: 1,0:11:18.77,0:11:21.27,Default,,0,0,0,,{\b1}[sighs]\NIt's "Ever Free."{\b0}
+Dialogue: 1,0:11:21.32,0:11:23.23,Default,,0,0,0,,{\b1}Really?\NIs it now?{\b0}
+Dialogue: 1,0:11:23.28,0:11:25.28,Default,,0,0,0,,{\b1}[laughs]\NMy memory failed me.{\b0}
+Dialogue: 1,0:11:25.32,0:11:27.15,Default,,0,0,0,,{\b1}[engine whirring]{\b0}
+Dialogue: 1,0:11:30.45,0:11:32.16,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:11:33.24,0:11:34.66,Default,,0,0,0,,{\b1}Hey, so, uh...{\b0}
+Dialogue: 1,0:11:34.70,0:11:36.41,Default,,0,0,0,,{\b1}Sorry, he was bein' a butt\Nwhen we first met.{\b0}
+Dialogue: 1,0:11:36.46,0:11:38.00,Default,,0,0,0,,{\b1}Bad mood, I guess.{\b0}
+Dialogue: 1,0:11:38.79,0:11:41.42,Default,,0,0,0,,{\b1}Say hello!\NThis is Big Johnny.{\b0}
+Dialogue: 1,0:11:41.46,0:11:42.88,Default,,0,0,0,,{\b1}My son!{\b0}
+Dialogue: 1,0:11:43.80,0:11:45.09,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NNothing?{\b0}
+Dialogue: 1,0:11:45.13,0:11:46.88,Default,,0,0,0,,{\b1}Does this guy hate me\Nor something?{\b0}
+Dialogue: 1,0:11:46.92,0:11:49.39,Default,,0,0,0,,{\b1}I just need to find a common\Ninterest to break the ice.{\b0}
+Dialogue: 1,0:11:50.26,0:11:52.43,Default,,0,0,0,,{\b1}Hey, that's a whisper flower,\Nisn't it?{\b0}
+Dialogue: 1,0:11:52.47,0:11:54.60,Default,,0,0,0,,{\b1}We used to have those\Ngrowing next to our house!{\b0}
+Dialogue: 1,0:11:55.72,0:11:59.23,Default,,0,0,0,,{\b1}Big J used to chew on 'em,\Nand I'd smack his bum!{\b0}
+Dialogue: 1,0:11:59.27,0:12:00.81,Default,,0,0,0,,{\b1}Hm?{\b0}
+Dialogue: 1,0:12:00.86,0:12:02.27,Default,,0,0,0,,{\b1}Swing and a miss!{\b0}
+Dialogue: 1,0:12:02.31,0:12:03.73,Default,,0,0,0,,{\b1}No common ground there, huh?{\b0}
+Dialogue: 1,0:12:04.11,0:12:05.57,Default,,0,0,0,,{\b1}If flowers aren't his jam,{\b0}
+Dialogue: 1,0:12:05.61,0:12:07.74,Default,,0,0,0,,{\b1}then I'll have to just think\Nof something else.{\b0}
+Dialogue: 1,0:12:07.78,0:12:09.07,Default,,0,0,0,,{\b1}Oh!{\b0}
+Dialogue: 1,0:12:09.11,0:12:11.45,Default,,0,0,0,,{\b1}He's my son and all,\Nbut not by blood.{\b0}
+Dialogue: 1,0:12:11.49,0:12:13.03,Default,,0,0,0,,{\b1}That's why he and I\Nare so different.{\b0}
+Dialogue: 1,0:12:13.08,0:12:14.83,Default,,0,0,0,,{\b1}He's way naughtier than I am.{\b0}
+Dialogue: 1,0:12:15.58,0:12:17.96,Default,,0,0,0,,{\b1}Hey, you got any\Nparenting advice?{\b0}
+Dialogue: 1,0:12:18.00,0:12:20.17,Default,,0,0,0,,{\b1}Oh, right, since chatting\Nisn't your thing,{\b0}
+Dialogue: 1,0:12:20.21,0:12:21.67,Default,,0,0,0,,{\b1}we should message on FOMO!{\b0}
+Dialogue: 1,0:12:22.50,0:12:24.09,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NNot even a blink!{\b0}
+Dialogue: 1,0:12:24.13,0:12:27.30,Default,,0,0,0,,{\b1}Liu's chatting 101 tips\Nare failing me big time!{\b0}
+Dialogue: 1,0:12:34.10,0:12:36.01,Default,,0,0,0,,{\b1}Hm?\N[chuckles]{\b0}
+Dialogue: 1,0:12:36.06,0:12:38.39,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:12:41.65,0:12:43.65,Default,,0,0,0,,{\b1}Reminds me of when I was a kid.{\b0}
+Dialogue: 1,0:12:43.69,0:12:45.73,Default,,0,0,0,,{\b1}My dad was driving us\Nto our new town.{\b0}
+Dialogue: 1,0:12:45.77,0:12:47.36,Default,,0,0,0,,{\b1}to build our new home.{\b0}
+Dialogue: 1,0:12:48.15,0:12:50.53,Default,,0,0,0,,{\b1}Big J needed\Nsome time to adjust.{\b0}
+Dialogue: 1,0:12:50.57,0:12:52.53,Default,,0,0,0,,{\b1}He kept getting into trouble.{\b0}
+Dialogue: 1,0:12:52.57,0:12:54.74,Default,,0,0,0,,{\b1}It was a mess!{\b0}
+Dialogue: 1,0:12:55.62,0:12:58.25,Default,,0,0,0,,{\b1}I haven't thought about\Nthose days in a long time.{\b0}
+Dialogue: 1,0:12:59.12,0:13:01.04,Default,,0,0,0,,{\b1}It's weird, but whenever\NI run into you.{\b0}
+Dialogue: 1,0:13:01.71,0:13:03.50,Default,,0,0,0,,{\b1}I start remembering the past.{\b0}
+Dialogue: 1,0:13:05.25,0:13:07.30,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:13:07.34,0:13:08.97,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:13:11.97,0:13:15.14,Default,,0,0,0,,{\b1}Do as the wind does.\NKeep blowing forward!{\b0}
+Dialogue: 1,0:13:15.18,0:13:18.31,Default,,0,0,0,,{\b1}Thank you!\NThat was a message, right?{\b0}
+Dialogue: 1,0:13:18.35,0:13:19.77,Default,,0,0,0,,{\b1}To let the past go!{\b0}
+Dialogue: 1,0:13:20.68,0:13:23.10,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NEver since Vortex died,{\b0}
+Dialogue: 1,0:13:23.15,0:13:24.69,Default,,0,0,0,,{\b1}I've lost all direction.{\b0}
+Dialogue: 1,0:13:24.73,0:13:26.27,Default,,0,0,0,,{\b1}[Big Johnny squeals]{\b0}
+Dialogue: 1,0:13:26.32,0:13:28.61,Default,,0,0,0,,{\b1}Maybe it's time to pull\Nmy head outta the past...{\b0}
+Dialogue: 1,0:13:28.65,0:13:30.03,Default,,0,0,0,,{\b1}and plunge into the future!{\b0}
+Dialogue: 1,0:13:30.07,0:13:31.70,Default,,0,0,0,,{\b1}[Big Johnny squeaks]{\b0}
+Dialogue: 1,0:13:31.74,0:13:33.45,Default,,0,0,0,,{\b1}[sobbing]{\b0}
+Dialogue: 1,0:13:34.53,0:13:37.03,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NDad, if you were still here...{\b0}
+Dialogue: 1,0:13:38.29,0:13:40.41,Default,,0,0,0,,{\b1}how would you want me to live?{\b0}
+Dialogue: 1,0:13:40.46,0:13:42.29,Default,,0,0,0,,{\b1}Who would you want me to be?{\b0}
+Dialogue: 1,0:13:43.08,0:13:44.58,Default,,0,0,0,,{\b1}[sniffles]{\b0}
+Dialogue: 1,0:13:45.46,0:13:47.59,Default,,0,0,0,,{\b1}-Ah?\N-[Big Johnny squeaks]{\b0}
+Dialogue: 1,0:13:50.67,0:13:52.88,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NThanks, Ghostblade.{\b0}
+Dialogue: 1,0:13:52.92,0:13:54.59,Default,,0,0,0,,{\b1}That was seriously wise!{\b0}
+Dialogue: 1,0:13:56.05,0:13:58.93,Default,,0,0,0,,{\b1}Whoa, you're into\NLucky Cyan's music?{\b0}
+Dialogue: 1,0:13:58.97,0:14:00.64,Default,,0,0,0,,{\b1}But you're so old!{\b0}
+Dialogue: 1,0:14:00.68,0:14:01.93,Default,,0,0,0,,{\b1}-[gasps]\N-[Lucky Cyan's song playing]{\b0}
+Dialogue: 1,0:14:01.98,0:14:03.52,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NIt hits the feels.{\b0}
+Dialogue: 1,0:14:03.56,0:14:06.23,Default,,0,0,0,,{\b1}Most folks who like it\Nhave a deep backstory!{\b0}
+Dialogue: 1,0:14:06.27,0:14:08.44,Default,,0,0,0,,{\b1}So?\NTell me yours!{\b0}
+Dialogue: 1,0:14:10.49,0:14:13.95,Default,,0,0,0,,{\b1}[MICKY] I heard about\NProfessor Luo Tong's discovery.{\b0}
+Dialogue: 1,0:14:13.99,0:14:16.24,Default,,0,0,0,,{\b1}[KING]\NYou have quite the ear on you.{\b0}
+Dialogue: 1,0:14:16.28,0:14:17.83,Default,,0,0,0,,{\b1}[Micky chuckles]{\b0}
+Dialogue: 1,0:14:17.87,0:14:19.66,Default,,0,0,0,,{\b1}When you make such a big move,{\b0}
+Dialogue: 1,0:14:19.70,0:14:21.66,Default,,0,0,0,,{\b1}the echo reaches far and wide.{\b0}
+Dialogue: 1,0:14:22.37,0:14:25.08,Default,,0,0,0,,{\b1}But I'm not calling you\Nto lap up your information.{\b0}
+Dialogue: 1,0:14:25.12,0:14:28.75,Default,,0,0,0,,{\b1}Truth is,\NI have some intel of my own.{\b0}
+Dialogue: 1,0:14:29.21,0:14:30.88,Default,,0,0,0,,{\b1}In 18 A.C,{\b0}
+Dialogue: 1,0:14:30.92,0:14:34.17,Default,,0,0,0,,{\b1}MG sent the Hero Sheng\Nto investigate the crash site{\b0}
+Dialogue: 1,0:14:34.22,0:14:37.55,Default,,0,0,0,,{\b1}of a strange spaceship,\Nits origins alien.{\b0}
+Dialogue: 1,0:14:37.60,0:14:39.14,Default,,0,0,0,,{\b1}I don't recall his findings{\b0}
+Dialogue: 1,0:14:39.18,0:14:41.10,Default,,0,0,0,,{\b1}being reported\Nto the Commission.{\b0}
+Dialogue: 1,0:14:41.14,0:14:44.23,Default,,0,0,0,,{\b1}So, if Sheng\Ndiscovered something,{\b0}
+Dialogue: 1,0:14:44.27,0:14:46.48,Default,,0,0,0,,{\b1}-or took a souvenir...\N-[door glides open]{\b0}
+Dialogue: 1,0:14:46.52,0:14:48.86,Default,,0,0,0,,{\b1}-...we know who he would tell,\Nyes?{\b0}
+Dialogue: 1,0:14:49.65,0:14:51.11,Default,,0,0,0,,{\b1}-[KING] Understood.\N-[door glides shut]{\b0}
+Dialogue: 1,0:14:51.15,0:14:53.15,Default,,0,0,0,,{\b1}[Micky chuckles]{\b0}
+Dialogue: 1,0:14:53.90,0:14:55.61,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:14:55.65,0:14:58.07,Default,,0,0,0,,{\b1}[LIU ZHEN] Quite the time to\Nexpose this to the Commission.{\b0}
+Dialogue: 1,0:15:00.41,0:15:02.58,Default,,0,0,0,,{\b1}And won't Rock know\Nwhere to look?{\b0}
+Dialogue: 1,0:15:03.45,0:15:06.33,Default,,0,0,0,,{\b1}Little Johnny is FOMO's man.\NWe're fine.{\b0}
+Dialogue: 1,0:15:06.37,0:15:09.17,Default,,0,0,0,,{\b1}If Rock has a bone to pick,\Nhe can take it up with Zac{\b0}
+Dialogue: 1,0:15:09.21,0:15:10.96,Default,,0,0,0,,{\b1}at no cost to you or me.{\b0}
+Dialogue: 1,0:15:12.00,0:15:14.97,Default,,0,0,0,,{\b1}I wondered how you were so calm\Nin the midst of all this.{\b0}
+Dialogue: 1,0:15:15.01,0:15:16.55,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:15:16.59,0:15:18.26,Default,,0,0,0,,{\b1}You're too busy\Nstirring the pot.{\b0}
+Dialogue: 1,0:15:18.30,0:15:19.72,Default,,0,0,0,,{\b1}That's the fun job.{\b0}
+Dialogue: 1,0:15:20.05,0:15:22.18,Default,,0,0,0,,{\b1}-[beeping] -[liquid trickling]\N-[Micky chuckles]{\b0}
+Dialogue: 1,0:15:22.22,0:15:24.02,Default,,0,0,0,,{\b1}Well, there's that.{\b0}
+Dialogue: 1,0:15:24.06,0:15:25.52,Default,,0,0,0,,{\b1}Plus, our special guest\Nshould be{\b0}
+Dialogue: 1,0:15:25.56,0:15:27.64,Default,,0,0,0,,{\b1}crashing their party\Nany minute.{\b0}
+Dialogue: 1,0:15:28.52,0:15:31.31,Default,,0,0,0,,{\b1}[DJ Shindig gasping]{\b0}
+Dialogue: 1,0:15:34.03,0:15:36.24,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:15:44.29,0:15:45.75,Default,,0,0,0,,{\b1}I owe you.{\b0}
+Dialogue: 1,0:15:46.71,0:15:48.63,Default,,0,0,0,,{\b1}We're making\Ntremendous progress{\b0}
+Dialogue: 1,0:15:48.67,0:15:50.88,Default,,0,0,0,,{\b1}in the amplification of Fear.{\b0}
+Dialogue: 1,0:15:50.92,0:15:53.30,Default,,0,0,0,,{\b1}All thanks\Nto great journalist Liu.{\b0}
+Dialogue: 1,0:15:53.34,0:15:55.21,Default,,0,0,0,,{\b1}Thank the employees at the lab.{\b0}
+Dialogue: 1,0:15:55.67,0:15:58.84,Default,,0,0,0,,{\b1}Their research proved that\NFear Value is a necessity.{\b0}
+Dialogue: 1,0:15:59.30,0:16:02.55,Default,,0,0,0,,{\b1}And it's far more stable\Nand reliable than Trust.{\b0}
+Dialogue: 1,0:16:02.60,0:16:04.56,Default,,0,0,0,,{\b1}Suppose so?{\b0}
+Dialogue: 1,0:16:04.60,0:16:07.81,Default,,0,0,0,,{\b1}There are other investigators\Nwho would agree with you.{\b0}
+Dialogue: 1,0:16:07.85,0:16:09.39,Default,,0,0,0,,{\b1}Hm.{\b0}
+Dialogue: 1,0:16:09.44,0:16:11.36,Default,,0,0,0,,{\b1}What are you saying?{\b0}
+Dialogue: 1,0:16:11.40,0:16:12.94,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:16:12.98,0:16:15.98,Default,,0,0,0,,{\b1}Chaos breeds the most\Nmemorable heroes.{\b0}
+Dialogue: 1,0:16:16.74,0:16:19.15,Default,,0,0,0,,{\b1}So, I invite the competition.{\b0}
+Dialogue: 1,0:16:20.07,0:16:22.83,Default,,0,0,0,,{\b1}The more looking into Fear,\Nthe merrier.{\b0}
+Dialogue: 1,0:16:22.87,0:16:24.66,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:16:25.12,0:16:28.25,Default,,0,0,0,,{\b1}[liquid burbling]{\b0}
+Dialogue: 1,0:16:32.63,0:16:35.17,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:16:38.84,0:16:40.59,Default,,0,0,0,,{\b1}[WANG NUONUO]\NSo cute!{\b0}
+Dialogue: 1,0:16:40.64,0:16:42.68,Default,,0,0,0,,{\b1}He may look\Nsuper cute right now,{\b0}
+Dialogue: 1,0:16:42.72,0:16:44.68,Default,,0,0,0,,{\b1}but just wait 'til\Nhe throws a tantrum.{\b0}
+Dialogue: 1,0:16:44.72,0:16:46.35,Default,,0,0,0,,{\b1}Everybody, get out of the way!{\b0}
+Dialogue: 1,0:16:47.22,0:16:48.64,Default,,0,0,0,,{\b1}Hey, Little Johnny?{\b0}
+Dialogue: 1,0:16:48.68,0:16:50.73,Default,,0,0,0,,{\b1}Sorry, we attacked\Nyou guys out of the blue.{\b0}
+Dialogue: 1,0:16:50.77,0:16:52.23,Default,,0,0,0,,{\b1}Out of the blue?{\b0}
+Dialogue: 1,0:16:52.27,0:16:54.44,Default,,0,0,0,,{\b1}It's been my plan all along\Nto find that bastard,{\b0}
+Dialogue: 1,0:16:54.48,0:16:56.15,Default,,0,0,0,,{\b1}and bust his ass!{\b0}
+Dialogue: 1,0:16:56.19,0:16:57.57,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:16:57.61,0:16:59.15,Default,,0,0,0,,{\b1}[LUO TONG] I should've\Ntold them about you,{\b0}
+Dialogue: 1,0:16:59.19,0:17:01.45,Default,,0,0,0,,{\b1}but I kept\Nyour involvement a secret.{\b0}
+Dialogue: 1,0:17:01.49,0:17:03.62,Default,,0,0,0,,{\b1}I see now that was a mistake.{\b0}
+Dialogue: 1,0:17:03.66,0:17:05.79,Default,,0,0,0,,{\b1}My apologies.{\b0}
+Dialogue: 1,0:17:05.83,0:17:07.70,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:17:09.29,0:17:10.75,Default,,0,0,0,,{\b1}[LITTLE JOHNNY] Did\NGhostblade do something, or--{\b0}
+Dialogue: 1,0:17:10.79,0:17:12.58,Default,,0,0,0,,{\b1}That monster\Nis a voyeur, a stalker,{\b0}
+Dialogue: 1,0:17:12.63,0:17:14.00,Default,,0,0,0,,{\b1}and a damn degenerate!{\b0}
+Dialogue: 1,0:17:14.04,0:17:16.38,Default,,0,0,0,,{\b1}He's followed Nuonuo for ages!{\b0}
+Dialogue: 1,0:17:16.42,0:17:17.80,Default,,0,0,0,,{\b1}Bury him under the jail!{\b0}
+Dialogue: 1,0:17:17.84,0:17:19.67,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NGhostblade, a stalker?{\b0}
+Dialogue: 1,0:17:19.72,0:17:21.13,Default,,0,0,0,,{\b1}No way.{\b0}
+Dialogue: 1,0:17:21.17,0:17:23.85,Default,,0,0,0,,{\b1}He's understanding\Nand compassionate, right?{\b0}
+Dialogue: 1,0:17:23.89,0:17:25.68,Default,,0,0,0,,{\b1}No, he would never do that!{\b0}
+Dialogue: 1,0:17:25.72,0:17:26.97,Default,,0,0,0,,{\b1}Wait, I get it!{\b0}
+Dialogue: 1,0:17:27.02,0:17:29.02,Default,,0,0,0,,{\b1}His power makes it\Nimpossible for him{\b0}
+Dialogue: 1,0:17:29.06,0:17:30.48,Default,,0,0,0,,{\b1}to express his feelings.{\b0}
+Dialogue: 1,0:17:30.52,0:17:33.19,Default,,0,0,0,,{\b1}When he falls for somebody,\Nhe can't tell them!{\b0}
+Dialogue: 1,0:17:33.90,0:17:35.27,Default,,0,0,0,,{\b1}In that case,{\b0}
+Dialogue: 1,0:17:35.31,0:17:37.40,Default,,0,0,0,,{\b1}then I'll express\Nhis love for him!{\b0}
+Dialogue: 1,0:17:37.44,0:17:39.32,Default,,0,0,0,,{\b1}I gotcha, bro!{\b0}
+Dialogue: 1,0:17:40.32,0:17:42.70,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:17:48.54,0:17:50.04,Default,,0,0,0,,{\b1}[clears throat]{\b0}
+Dialogue: 1,0:17:50.08,0:17:52.79,Default,,0,0,0,,{\b1}The first crime\Nwas my daughter's.{\b0}
+Dialogue: 1,0:17:52.83,0:17:54.63,Default,,0,0,0,,{\b1}You acted impulsively.{\b0}
+Dialogue: 1,0:17:54.67,0:17:56.13,Default,,0,0,0,,{\b1}Excuse me, what?{\b0}
+Dialogue: 1,0:17:56.17,0:17:57.29,Default,,0,0,0,,{\b1}This was justice!{\b0}
+Dialogue: 1,0:17:57.34,0:17:59.50,Default,,0,0,0,,{\b1}I caught this pervball\Nred-handed!{\b0}
+Dialogue: 1,0:17:59.55,0:18:01.63,Default,,0,0,0,,{\b1}[LITTLE JOHNNY] [whispering]\NUhh, bad look, bro.{\b0}
+Dialogue: 1,0:18:02.42,0:18:05.30,Default,,0,0,0,,{\b1}Ghostblade,\Nis what they say true?{\b0}
+Dialogue: 1,0:18:07.14,0:18:09.52,Default,,0,0,0,,{\b1}Innocent until proven guilty!{\b0}
+Dialogue: 1,0:18:11.14,0:18:12.89,Default,,0,0,0,,{\b1}[LOLI]\NYou see, Dad?{\b0}
+Dialogue: 1,0:18:12.94,0:18:14.44,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NYou poor fool!{\b0}
+Dialogue: 1,0:18:14.48,0:18:16.10,Default,,0,0,0,,{\b1}It's all\Na big misunderstanding,{\b0}
+Dialogue: 1,0:18:16.15,0:18:17.36,Default,,0,0,0,,{\b1}don't throw in the towel!{\b0}
+Dialogue: 1,0:18:17.40,0:18:19.07,Default,,0,0,0,,{\b1}At least, you've got me\Non your side!{\b0}
+Dialogue: 1,0:18:19.78,0:18:21.23,Default,,0,0,0,,{\b1}[WANG NUONUO]\NWhy would he--{\b0}
+Dialogue: 1,0:18:21.28,0:18:23.07,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NWait, that explains it!{\b0}
+Dialogue: 1,0:18:23.11,0:18:24.82,Default,,0,0,0,,{\b1}His eyes were filled with\Nan abject sadness in the car.{\b0}
+Dialogue: 1,0:18:24.86,0:18:27.62,Default,,0,0,0,,{\b1}We got deep, like subterranean!{\b0}
+Dialogue: 1,0:18:28.49,0:18:30.24,Default,,0,0,0,,{\b1}My man is in major despair.{\b0}
+Dialogue: 1,0:18:30.29,0:18:32.58,Default,,0,0,0,,{\b1}He even played Lucky Cyan's\N"My Color!"{\b0}
+Dialogue: 1,0:18:32.62,0:18:35.42,Default,,0,0,0,,{\b1}Uh, isn't "My Color"\NNuonuo's favorite song?{\b0}
+Dialogue: 1,0:18:35.46,0:18:37.88,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NOhh, pum, pum, pum.{\b0}
+Dialogue: 1,0:18:37.92,0:18:39.88,Default,,0,0,0,,{\b1}I suspect he's been\Nsecretly taking note{\b0}
+Dialogue: 1,0:18:39.92,0:18:41.71,Default,,0,0,0,,{\b1}of all the things\NNuonuo is into!{\b0}
+Dialogue: 1,0:18:41.76,0:18:43.67,Default,,0,0,0,,{\b1}That's smart.\NCould be!{\b0}
+Dialogue: 1,0:18:43.72,0:18:45.76,Default,,0,0,0,,{\b1}Got any more\Npotential clues for me?{\b0}
+Dialogue: 1,0:18:45.80,0:18:47.43,Default,,0,0,0,,{\b1}[chuckles]\NEpic win!{\b0}
+Dialogue: 1,0:18:47.47,0:18:49.76,Default,,0,0,0,,{\b1}Now, they all know how\Ndevoted you are to your lady!{\b0}
+Dialogue: 1,0:18:49.81,0:18:52.02,Default,,0,0,0,,{\b1}Just one,\Nhe had a whisper flower!{\b0}
+Dialogue: 1,0:18:52.06,0:18:54.10,Default,,0,0,0,,{\b1}That's Nuonuo's\Nfavorite flower!{\b0}
+Dialogue: 1,0:18:54.14,0:18:55.98,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NYeah, you Nuonuo, that's right!{\b0}
+Dialogue: 1,0:18:56.02,0:18:59.82,Default,,0,0,0,,{\b1}Now, you're getting it, just\Nput the last pieces together!{\b0}
+Dialogue: 1,0:19:00.02,0:19:01.65,Default,,0,0,0,,{\b1}But what could his motive be?{\b0}
+Dialogue: 1,0:19:01.69,0:19:03.19,Default,,0,0,0,,{\b1}Elementary, my dear Johnny.{\b0}
+Dialogue: 1,0:19:03.23,0:19:06.20,Default,,0,0,0,,{\b1}This is a case\Nof all-consuming obsession!{\b0}
+Dialogue: 1,0:19:06.24,0:19:08.99,Default,,0,0,0,,{\b1}Oh, crap, that wasn't where\Nthat was supposed to go at all!{\b0}
+Dialogue: 1,0:19:09.03,0:19:11.79,Default,,0,0,0,,{\b1}Stop, stop.\NEnough.{\b0}
+Dialogue: 1,0:19:11.83,0:19:13.70,Default,,0,0,0,,{\b1}Everyone, just calm down.{\b0}
+Dialogue: 1,0:19:14.79,0:19:16.00,Default,,0,0,0,,{\b1}[Little Johnny sighs]{\b0}
+Dialogue: 1,0:19:16.04,0:19:18.42,Default,,0,0,0,,{\b1}Ghostblade,\Ncome with me, please.{\b0}
+Dialogue: 1,0:19:20.13,0:19:22.42,Default,,0,0,0,,{\b1}[LITTLE JOHNNY] I'm sorry I\Ncouldn't do more, GOATblade.{\b0}
+Dialogue: 1,0:19:22.46,0:19:24.21,Default,,0,0,0,,{\b1}But you dug that hole yourself,{\b0}
+Dialogue: 1,0:19:24.26,0:19:27.01,Default,,0,0,0,,{\b1}and we'll need a backhoe\Nto get you out!{\b0}
+Dialogue: 1,0:19:28.14,0:19:29.64,Default,,0,0,0,,{\b1}[slurping]{\b0}
+Dialogue: 1,0:19:31.14,0:19:32.31,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:19:32.35,0:19:33.89,Default,,0,0,0,,{\b1}You already knew\Nthat the survey{\b0}
+Dialogue: 1,0:19:33.93,0:19:36.02,Default,,0,0,0,,{\b1}would turn into a mess.{\b0}
+Dialogue: 1,0:19:36.06,0:19:37.98,Default,,0,0,0,,{\b1}You're keeping a safe distance,{\b0}
+Dialogue: 1,0:19:38.02,0:19:39.90,Default,,0,0,0,,{\b1}letting it unfold.{\b0}
+Dialogue: 1,0:19:39.94,0:19:41.77,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:19:41.82,0:19:43.48,Default,,0,0,0,,{\b1}It's like I told you.{\b0}
+Dialogue: 1,0:19:43.53,0:19:44.90,Default,,0,0,0,,{\b1}Chaos is good for business,{\b0}
+Dialogue: 1,0:19:44.94,0:19:47.28,Default,,0,0,0,,{\b1}and I'm a businessman,\Nafter all.{\b0}
+Dialogue: 1,0:19:48.16,0:19:50.16,Default,,0,0,0,,{\b1}-You rea--\N-[doorbell ringing]{\b0}
+Dialogue: 1,0:19:51.24,0:19:52.24,Default,,0,0,0,,{\b1}Come in.{\b0}
+Dialogue: 1,0:19:52.28,0:19:53.99,Default,,0,0,0,,{\b1}[door glides open]{\b0}
+Dialogue: 1,0:19:54.04,0:19:55.50,Default,,0,0,0,,{\b1}Uncle Micky.{\b0}
+Dialogue: 1,0:19:55.54,0:19:57.00,Default,,0,0,0,,{\b1}What is it you need?{\b0}
+Dialogue: 1,0:19:57.04,0:19:58.37,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:19:58.41,0:20:00.08,Default,,0,0,0,,{\b1}-What are you doing here?\N-Queen, dear!{\b0}
+Dialogue: 1,0:20:00.13,0:20:02.42,Default,,0,0,0,,{\b1}Can I get you anything?\NCoffee?{\b0}
+Dialogue: 1,0:20:02.46,0:20:04.67,Default,,0,0,0,,{\b1}Or maybe you should\Nstick to water.{\b0}
+Dialogue: 1,0:20:04.71,0:20:06.67,Default,,0,0,0,,{\b1}You're still in recovery,\Naren't you?{\b0}
+Dialogue: 1,0:20:06.72,0:20:09.14,Default,,0,0,0,,{\b1}Tell us, have you been\Nfeeling better?{\b0}
+Dialogue: 1,0:20:09.18,0:20:10.68,Default,,0,0,0,,{\b1}Indeed, I have.{\b0}
+Dialogue: 1,0:20:10.72,0:20:13.22,Default,,0,0,0,,{\b1}I've even started\Nmy training again.{\b0}
+Dialogue: 1,0:20:13.93,0:20:16.18,Default,,0,0,0,,{\b1}Dad?\NYou're here, too?{\b0}
+Dialogue: 1,0:20:16.22,0:20:19.10,Default,,0,0,0,,{\b1}Yeah, your uncle's\Nfeeling a bit chatty.{\b0}
+Dialogue: 1,0:20:19.60,0:20:20.90,Default,,0,0,0,,{\b1}Quite, but your rest{\b0}
+Dialogue: 1,0:20:20.94,0:20:22.69,Default,,0,0,0,,{\b1}is more important\Nthan my ramblings.{\b0}
+Dialogue: 1,0:20:22.73,0:20:26.28,Default,,0,0,0,,{\b1}Your father and I think you\Ncould use a little vacation.{\b0}
+Dialogue: 1,0:20:27.15,0:20:29.49,Default,,0,0,0,,{\b1}Really?\NWhere?{\b0}
+Dialogue: 1,0:20:29.74,0:20:32.74,Default,,0,0,0,,{\b1}[MICKY] Around where\Nthat alien spaceship crashed.{\b0}
+Dialogue: 1,0:20:32.78,0:20:34.87,Default,,0,0,0,,{\b1}What do you think, Dad?{\b0}
+Dialogue: 1,0:20:35.33,0:20:37.12,Default,,0,0,0,,{\b1}Will you allow it?{\b0}
+Dialogue: 1,0:20:37.16,0:20:39.12,Default,,0,0,0,,{\b1}[crying]{\b0}
+Dialogue: 1,0:20:40.50,0:20:42.33,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:20:42.59,0:20:45.17,Default,,0,0,0,,{\b1}I'm more jealous\Nof you than anyone!{\b0}
+Dialogue: 1,0:20:45.21,0:20:48.38,Default,,0,0,0,,{\b1}You get to be yourself\Nand you get to be a hero!{\b0}
+Dialogue: 1,0:20:48.42,0:20:50.05,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NIt sounds great on paper{\b0}
+Dialogue: 1,0:20:50.09,0:20:53.85,Default,,0,0,0,,{\b1}but my life\Nis freaking hard, man!{\b0}
+Dialogue: 1,0:20:53.89,0:20:55.60,Default,,0,0,0,,{\b1}[crying]{\b0}
+Dialogue: 1,0:20:57.43,0:20:59.64,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:21:01.73,0:21:04.19,Default,,0,0,0,,{\b1}[LITTLE JOHNNY] Big Johnny,\Nwhere are you going, son?{\b0}
+Dialogue: 1,0:21:04.23,0:21:06.27,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:08.19,0:21:10.57,Default,,0,0,0,,{\b1}Hey, where are you?{\b0}
+Dialogue: 1,0:21:10.61,0:21:12.16,Default,,0,0,0,,{\b1}Are you leaving me, too?{\b0}
+Dialogue: 1,0:21:12.20,0:21:13.91,Default,,0,0,0,,{\b1}Come back!{\b0}
+Dialogue: 1,0:21:13.95,0:21:16.04,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:17.49,0:21:19.29,Default,,0,0,0,,{\b1}Whoa, wha...?{\b0}
+Dialogue: 1,0:21:19.33,0:21:20.83,Default,,0,0,0,,{\b1}Where am I?{\b0}
+Dialogue: 1,0:21:21.75,0:21:23.21,Default,,0,0,0,,{\b1}[Sheng grunts]{\b0}
+Dialogue: 1,0:21:23.96,0:21:26.50,Default,,0,0,0,,{\b1}[sighs]\NDon't just stare at me.{\b0}
+Dialogue: 1,0:21:26.55,0:21:28.30,Default,,0,0,0,,{\b1}Come here, give me a hand.{\b0}
+Dialogue: 1,0:21:28.34,0:21:30.13,Default,,0,0,0,,{\b1}Ah?{\b0}
+Dialogue: 1,0:21:30.17,0:21:32.22,Default,,0,0,0,,{\b1}Dad!{\b0}
+Dialogue: 1,0:21:33.30,0:21:34.89,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:21:36.01,0:21:38.02,Default,,0,0,0,,{\b1}[Big Johnny squeaks]{\b0}
+Dialogue: 1,0:21:39.14,0:21:41.68,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NPapa, where are you?{\b0}
+Dialogue: 1,0:21:42.06,0:21:43.85,Default,,0,0,0,,{\b1}I miss home!{\b0}
+Dialogue: 1,0:21:44.61,0:21:47.11,Default,,0,0,0,,{\b1}-Please.\N-[Big Johnny squeaks]{\b0}
+Dialogue: 1,0:21:48.28,0:21:49.99,Default,,0,0,0,,{\b1}[LITTLE JOHNNY]\NThese marks.{\b0}
+Dialogue: 1,0:21:51.07,0:21:53.11,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:21:53.16,0:21:55.07,Default,,0,0,0,,{\b1}No.\NNo!{\b0}
+Dialogue: 1,0:21:55.12,0:21:57.53,Default,,0,0,0,,{\b1}Papa!\NWait for us!{\b0}
+Dialogue: 1,0:21:57.58,0:21:59.20,Default,,0,0,0,,{\b1}We're gonna save you!{\b0}
+Dialogue: 1,0:21:59.24,0:22:01.20,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:22:02.33,0:22:03.96,Default,,0,0,0,,{\b1}[Big Johnny growls]{\b0}
+Dialogue: 1,0:22:04.00,0:22:06.04,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:22:06.09,0:22:08.42,Default,,0,0,0,,{\b1}[trembling]{\b0}
+Dialogue: 1,0:22:08.88,0:22:11.55,Default,,0,0,0,,{\b1}[roaring]{\b0}
+
+ 

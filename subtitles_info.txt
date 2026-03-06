@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] To Be Hero X S01E18 1080p x265 10bit WEB-DL Multi Audio ESub
+
+Language: eng
+Title: English Signs
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/b6ae76e1a4ea7341ef0cd0960324d47c.ass
+Filename: bfaded385f795d71_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English Dubtitle
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/7b1faf12cc80009c617c5f8148e83091.ass
+Filename: c49fdcbc26aba2df_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/2f28a4c7d415c6a79f34a94629b14287.ass
+Filename: ec13c17d769689f1_eng_2.ass
+
+--------------------------------------------------------------------------------
+

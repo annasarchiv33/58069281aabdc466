@@ -1,0 +1,10 @@
+Video URL:
+https://annasarchiv33.github.io/player/?list=https://raw.githubusercontent.com/annasarchiv33/58069281aabdc466/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://annasarchiv33.github.io/player/?list=https://raw.githubusercontent.com/annasarchiv33/58069281aabdc466/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English Signs): https://user-images.lasyhost.tech/subtitles/b6ae76e1a4ea7341ef0cd0960324d47c.ass
+  - eng (English Dubtitle): https://user-images.lasyhost.tech/subtitles/7b1faf12cc80009c617c5f8148e83091.ass
+  - eng (English): https://user-images.lasyhost.tech/subtitles/2f28a4c7d415c6a79f34a94629b14287.ass
